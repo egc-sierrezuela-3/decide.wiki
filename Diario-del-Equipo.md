@@ -1,36 +1,41 @@
-Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
-
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-(usar el nombra del proyecto siguiendo el patrón indicado)
-* grupo X (1, 2 o 3 según corresponda)
+# Nombre del proyecto: decide-part-sierrezuela-3
+* grupo de clase: 2
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+## Miembros del grupo: 
+* García Cáceres María (https://github.com/margarcac1)
+* Gutierrez Ceballos Pablo (https://github.com/pabgutceb)
+* Parrado Gordón Raúl (https://github.com/raupargor)
+* Roldán Cadena Jesús (https://github.com/jesrolcad)
+* Torres Gómez Lucía (https://github.com/luctorgom)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 2
+* Total de reuniones presenciales: 0
+* Total de reuniones virtuales: 2
+* Total de tiempo empleado en reuniones presenciales: 0
+* Total de tiempo empleado en reuniones virtuales: 2h 30min
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
 (_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
-* Asistentes: A, B, C
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-01-NN: redacción del acuerdo
+  * Acuerdo 2021-01-01: Los módulos que serán mejorados son: votación, censo y virtualización.
 
 ## ACTA 2021-02
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2021-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2021-02-NN: redacción del acuerdo
+* Asistentes: 
+  * Grupo egc-sierrezuela-1:  Servando Figueroa Gómez, Francisco Javier Rodríguez Elena y Javier Ramos Arrondo.
+  * Grupo egc-sierrezuela-2: Alejandro Sanabria Cabeza, Jorge Hernestrosa-Ruíz Ruíz e Iván Romero Costa.
+  * Grupo egc-sierrezuela-3: Jesús Roldán Cadena, Lucía Torres Gómez, Raúl Parrado Gordón y María García Cáceres.
+
+* Acuerdos tomados: 
+  * Acuerdo 2021-02-01: Las reuniones se realizarán de manera online en el servidor de Discord creado.
+  * Acuerdo 2021-02-02 Se ha establecido la estructura que deben seguir las ramas e issues:
+            * Nombre rama de la issue: 
+                  feature/modulo-id_issue 
+                  test/modulo-id_issue
+            * Nombre issue: 
+                  Indicar Feature a desarrollar .
+                  Descripción: Explicar claramente la feature.
+  * Acuerdo 2021-02-03: La primera modificación que se realizará será la relativa al cambio a MongoDB.
