@@ -21,7 +21,7 @@
 (_usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto_)
 * Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
-  * Acuerdo 2021-01-01: Los módulos que serán mejorados son: votación, censo y virtualización.
+  * Acuerdo 2021-01-01: Los módulos que serán mejorados son: votación, censo y visualización.
 
 ## ACTA 2021-02
 * Asistentes: 
@@ -39,3 +39,10 @@
                   Indicar Feature a desarrollar .
                   Descripción: Explicar claramente la feature.
   * Acuerdo 2021-02-03: La primera modificación que se realizará será la relativa al cambio a MongoDB.
+
+
+## ACTA 2021-03
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Acuerdos tomados:
+  * Acuerdo 2021-03-01: Se ha establecido una plantilla para la realización de commits. 
+  * Acuerdo 2021-03-02: Se ha establecido una plantilla para la descfipción de issues.
