@@ -46,3 +46,8 @@
 * Acuerdos tomados:
   * Acuerdo 2021-03-01: Se ha establecido una plantilla para la realización de commits. 
   * Acuerdo 2021-03-02: Se ha establecido una plantilla para la descfipción de issues.
+
+## ACTA 2021-04
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Acuerdos tomados:
+  * Acuerdo 2021-04-01: Se han acordado una serie de tareas para realizar de los módulos votación, censo y visualización. 
