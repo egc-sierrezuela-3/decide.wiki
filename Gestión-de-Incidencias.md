@@ -1,6 +1,6 @@
 En el siguiente documento se define el proceso de gestión de incidencias que se va a realizar durante el proyecto.
 
-# Creación de Issue
+# Plantilla de Issue
 La **creación de cada Issue** conllevará los siguientes pasos:
 1. Título de la issue: Definición concisa y clara de la tarea a realizar.
 2. Descripción de la issue: Explicación completa de en qué consiste la tarea a realizar.
