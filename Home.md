@@ -17,3 +17,4 @@
 * [Sistema desplegado](https://sierrezuela3-decide.herokuapp.com/) 
 * [Gestión de incidencias](https://github.com/egc-sierrezuela-3/decide/wiki/Gestión-de-Incidencias) 
 * [Diario del equipo](https://github.com/egc-sierrezuela-3/decide/wiki/Diario-del-Equipo) 
+* [Documento del proyecto](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto)
