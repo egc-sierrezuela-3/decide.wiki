@@ -179,9 +179,6 @@ Creamos una carpeta y accedemos con la consola de comandos a ella
 `mkdir proyecto`                                                                                                                                                                              
 `cd proyecto`
 
-A continuación debemos crear el entorno virtual que utilizaremos:
- `sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev`
-
 Clonamos en local el proyecto y accedemos a él
 `Git clone https://github.com/egc-sierrezuela-3/decide.git`                                                                                                            
 `cd decide/decide`
