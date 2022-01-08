@@ -153,6 +153,7 @@ Durante el desarrollo del proyecto se han utilizado las siguientes herramientas 
 * **Docker**, para desplegar la aplicación mediante contenedores y aislar las diferentes partes del sistema. 
 * **Postgres**. Se ha utilizado como base de datos de la aplicación. 
 
+
 El lenguaje de programación ha sido Python y se han utilizado los siguientes módulos en estas versiones:
 * Django: 2.0
 * pycryptodome: 3.6.6
@@ -165,11 +166,15 @@ El lenguaje de programación ha sido Python y se han utilizado los siguientes m�
 * coverage: 4.5.2
 * django-nose: 1.4.6
 * jsonnet: 0.12.1
+Además, se ha instalado la librería de selenium y el navegador web Chromium junto con el driver chromedriver para realizar pruebas de navegación.
 
 Para desarrollar el código del proyecto todos los miembros del equipo han utilizado el IDE Visual Studio Code y la extensión de Python para poder ejecutar el código sin errores. 
 A continuación se explica cómo se ha instalado el sistema Decide en los equipos de los miembros del grupo. 
 
 ### Instalación del sistema Decide
+
+Lo primero que tenemos que hacer es crear un entorno virtual de Python mediante el comando `python3 -m venv <nombre>`. Para acceder al entorno virtual ejecutamos el comando `source <nombre>/bin/activate`
+
 Creamos una carpeta y accedemos con la consola de comandos a ella
 `mkdir proyecto`                                                                                                                                                                              
 `cd proyecto`
@@ -181,8 +186,8 @@ Clonamos en local el proyecto y accedemos a él
 `Git clone https://github.com/egc-sierrezuela-3/decide.git`                                                                                                            
 `cd decide/decide`
 
-Creamos un usuario decide y una base de datos para que guarden nuestra información:
-`sudo su - postgres`                                                                                                                                             
+Creamos un usuario decide y una base de datos para que guarden nuestra información:                                                                                    
+`sudo su - postgres`                                                                                                                                              
 `psql -c “create user decide with password ‘decide’”`                                                                                                                                             
 `psql -c “create database decide owner decide”`                                                                                                                                             
 `exit`                                                                                                                                             
@@ -232,6 +237,19 @@ DATABASES = {
 }
 KEYBITS = 256
 ```
+
+Creamos un usuario que tenga los permisos necesarios para poder modificar Decide. En nuestro caso lo llamaremos sierrezuela.                                   
+`./manage.py createsuperuser  sierrezuela`
+
+Migramos la base de datos                                                                                                                                         
+`./manage.py makemigration`
+
+`./manage.py migrate`                                                                                                                                             
+
+Desplegamos la aplicación con la configuración estipulada en el `local_settings.py`:                                                                              
+`./manage.py runserver`
+
+Accedemos a la URL que muestra por consola y ya tendríamos nuestra aplicación desplegada en local.
 
 
  ## Ejercicio de propuesta de cambio
