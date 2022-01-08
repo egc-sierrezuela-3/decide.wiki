@@ -132,7 +132,7 @@ Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /v
 
 
 ### Pintado de gráficas en visualización
-Esta implementación consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) concretamente lo aprendido a través de esta [página](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
+Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) y lo aprendido de esta [web](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
 En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
 
 
