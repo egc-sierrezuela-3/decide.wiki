@@ -1,36 +1,22 @@
 # Documento del proyecto
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
 
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este modelo de portada para el documento del proyecto y alójelo en su repositorio o en una página del wiki de la asignatura.
-
-Debe ser un documento elaborado en formato [wiki].
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el wiki de la asignatura o bien en el repositorio del proyecto usando para ello el lenguaje de markdown que ofrece github.
-
-Tenga en cuenta los siguientes comentarios generales:
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo markdown
-
-# Apartados del documento
+## Nombre del proyecto: decide-part-sierrezuela-3
+* Grupo de clase: 2
+* Curso: 4º Ingeniería de Software
+* Curso escolar: 2021/2022
+* Asignatura: Evolución y gestión de la configuración
 
 ## Indicadores del proyecto
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
 | Miembro del equipo| Horas 	| Commits| LoC| Test| Issues| Incremento|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| García Cáceres María| XX | XX | XX | [5](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [7](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Módulo visualización](https://github.com/egc-sierrezuela-3/decide/projects/3) |
-| Gutierrez Ceballos Pablo | XX | XX | XX | XX | XX | XX |
-| Parrado Gordón Raúl | XX | XX | XX | XX | XX | XX |
-| Roldán Cadena Jesús | XX | XX | XX | XX | XX | XX |
-| Torres Gómez Lucía | XX | XX | XX | XX | XX | XX |
+| García Cáceres María| XX | XX | XX | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [7](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Módulo visualización](https://github.com/egc-sierrezuela-3/decide/projects/3) |
+| Gutierrez Ceballos Pablo | XX | 1 | XX | 0 | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | 0 |
+| Parrado Gordón Raúl | XX | XX | XX | XX | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | XX |
+| Roldán Cadena Jesús | XX | XX | XX | XX | [16](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | XX |
+| Torres Gómez Lucía | XX | XX | XX | XX | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | XX |
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
-* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
@@ -42,11 +28,11 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
-El sistema desarrollado se trata de una aplicación derivada de la plataforma de voto electrónico Decide, ubicado en [este repositorio](https://github.com/wadobo/decide) 
+El sistema desarrollado se trata de una aplicación derivada de la plataforma de voto electrónico Decide, ubicado en este [repositorio](https://github.com/wadobo/decide) 
 
 Tal y como se menciona en dicho repositorio, Decide _“se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible”_. 
 
-### Descripción a nivel arquitectónico
+### 1. Descripción a nivel arquitectónico
 Decide es una aplicación desarrollada en Python mediante el framework Django, siguiendo una estructura arquitectónica muy similar al patrón Modelo-Vista-Controlador (MVC). En el caso de Decide se sigue un patrón basado en Model-Template-View (MTV), en el que los modelos sirven para acceder a la información, las Views almacenan la lógica y tratan la información de los modelos y las Templates se utilizan para mostrar la información al usuario. Los modelos se encuentran en el archivo models.py, las views en el archivo views.py y las templates en la carpeta templates.
 
 Tal y como se ha mencionado anteriormente, la aplicación ha sido desarrollada mediante el framework de Django. El flujo de ejecución de las aplicaciones que hacen uso de este framework suele ser el siguiente:
@@ -55,7 +41,7 @@ Tal y como se ha mencionado anteriormente, la aplicación ha sido desarrollada m
 2. Esta url está asociada a una vista (view), la cual se encarga de procesar la petición. Para ello, utiliza el modelo para leer/escribir datos  y después produce una respuesta HTTP, enviando los datos pertinentes a una template (view).
 3. La plantilla recibe los datos de la vista y muestra el resultado producido por la vista.
 
-### Componentes del sistema
+### 2. Componentes del sistema
 El sistema Decide se divide en varios módulos, tal y como define Wadobo en este [documento]:(https://github.com/wadobo/decide/blob/master/doc/subsistemas.md)
 
 * **Autenticación.** Módulo que permite iniciar sesión a los votantes a la hora de votar. 
@@ -86,39 +72,37 @@ A continuación se resume brevemente las relaciones entre los distintos módulos
 
 El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales sobre los módulos de **censo, votación y visualización,** tal y como se detalla en el siguiente apartado. 
 
-### Incrementos funcionales
+### 3. Incrementos funcionales
 
-### Exportación de censo
+### 3.1. Exportación de censo
 La funcionalidad de exportación de censo permite guardar en un archivo csv los censos que el usuario desee. Para acceder a esta funcionalidad es imprescindible que el usuario tenga el rol de administrador. 
 
 Esta función se encuentra accesible en  /admin/census/census. Una vez que el usuario administrador accede ahí, para utilizar esta funcionalidad deberá seleccionar los censos que desea exportar y acto seguido selecciona en el desplegable “actions” la funcionalidad de exportar censo. 
 
 Tras realizar la acción de exportar censo, se descargará en el equipo del usuario un archivo denominado “censo.csv” con los censos seleccionados. El archivo presenta la información en estructura de columnas. La primera columna se denomina “Id votante” y la segunda columna se denomina “Id votación”. Las filas siguientes representan los pares id del votante e id de la votación que se seleccionaron en la lista de censos del panel de administración. 
 
-### Importación de censo
+### 3.2. Importación de censo
 Análogamente, se ha desarrollado una funcionalidad que consiste en la importación de censos. Esta funcionalidad, al igual que la anterior, se encuentra en el panel de administración de censos (admin/census/census) y es imprescindible que el usuario tenga el rol de administrador. 
 
 El usuario administrador selecciona los censos que desea eliminar y a continuación elige los nuevos censos que quiere importar mediante la acción “Import census” del desplegable. Tras ello, el usuario será redirigido a una vista en la que deberá seleccionar el archivo de los censos que quiere importar en el formato indicado, teniendo en cuenta que no puede insertar censos que hagan referencias a votaciones o usuarios que no estén almacenados en la base de datos. 
 
 Si todo va bien, al realizar la importación de censos, el usuario obtendrá un mensaje de éxito con los censos que se han importado. Por el contrario, si el usuario ha intentado importar un archivo con el formato erróneo o con datos incorrectos, será avisado.
 
-### Validación de creación de censos
+### 3.3. Validación de creación de censos
 Como se ha mencionado en la funcionalidad anterior, la importación de censos requiere que los datos que se pretenden importar correspondan a votaciones y usuarios ya existentes en la base de datos. Para garantizar esto se ha realizado una validación del formulario de creación de censos que se encuentra en el panel de administrador. 
 
 La validación de creación de censos se encarga de comprobar si los ids que hacen referencia a la votación y a los usuarios existen en la base de datos. Si ese es el caso, el censo se creará correctamente. Sin embargo, si se introducen ids que no se corresponden con votaciones o usuarios ya existentes, entonces el usuario administrador será avisado y no se creará el censo correspondiente. 
 
-### Filtro de censos por edad o sexo
+### 3.4. Filtro de censos por edad o sexo
 Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido la implementación de filtros de edad o sexo.  De esta manera, un usuario administrador podrá filtrar los censos por votación (opción original del sistema Decide) por sexo “Hombre”, “Mujer” u “Otro” y por edad “18-30 años”, “31-50 años” y “+50 años”. Para este incremento funcional nuestro equipo se ha tenido que integrar con el equipo egc-sierrezuela-2, que se ha encargado de modificar el módulo de autenticación. Concretamente, entre otras tareas, realizó una modificación del modelo User de Django, añadiéndole una relación OneToOne a otra entidad denominada “Persona”, la cual posee los atributos edad, dirección ip, región y sexo. 
 
 Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/census, y para acceder a ella es fundamental que el usuario tenga roles de administrador. Una vez que acceda al panel de administración de censo deberá elegir el filtro que desea aplicar en el panel de la derecha, pudiendo combinar si lo desea varios filtros, como por ejemplo filtrar por votación y edad. 
 
-### Elección de tipo de post-procesado en la votación
+### 3.5. Elección de tipo de post-procesado en la votación
 
-### Soporte para preguntas múltiples en votación
+### 3.6. Soporte para preguntas múltiples en votación
 
-### Enlace personalizado para votar 
-
-### Mostrar información en tiempo real en visualización de resultados 
+### 3.7. Mostrar información en tiempo real en visualización de resultados 
 Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. La funcionalidad titulada como “visualización en tiempo real” permite conocer datos de las votaciones mientras se encuentran en progreso, por lo que saber cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
 
 Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /visualizer/id-votación. Dependiendo del estado de la votación que queremos visualizar, podremos ver tres posibilidades:
@@ -131,11 +115,9 @@ Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /v
 
 
 
-### Pintado de gráficas en visualización
+### 3.8. Pintado de gráficas en visualización
 Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) y lo aprendido de esta [web](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
 En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
-
-
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
@@ -235,8 +217,10 @@ DATABASES = {
 KEYBITS = 256
 ```
 
-Creamos un usuario que tenga los permisos necesarios para poder modificar Decide. En nuestro caso lo llamaremos sierrezuela.                                   
-`./manage.py createsuperuser  sierrezuela`
+Creamos un usuario que tenga los permisos necesarios para poder modificar Decide. En nuestro caso lo llamaremos admin1.                                   
+`./manage.py createsuperuser
+usuario: admin1
+password: decideadmin1`
 
 Migramos la base de datos                                                                                                                                         
 `./manage.py makemigration`
