@@ -16,9 +16,9 @@ En nuestro proyecto se han utilizado los siguientes tipos de ramas:
 
 Según las definiciones del apartado anterior, en el proyecto coexisten ramas del mismo tipo. Es por ello que se ha acordado utilizar una nomenclatura para diferenciarlas. La nomenclatura es del tipo `tiporama/project-id`, donde:
 
-* **tiporama **puede poseer los valores feature o test, dependiendo de si la rama se utilizará para desarrollar un incremento funcional o pruebas. 
-* **project **puede poseer los valores de los nombres de los tableros creados en el apartado Projects de GitHub. En nuestro caso, tenemos 3 tableros cuyos nombres coinciden con los nombres de los módulos de Decide que nuestro equipo ha modificado. 
-* **id **se corresponde con el id de la issue que GitHub asigna automáticamente cuando esta es creada. 
+* **tiporama** puede poseer los valores feature o test, dependiendo de si la rama se utilizará para desarrollar un incremento funcional o pruebas. 
+* **project** puede poseer los valores de los nombres de los tableros creados en el apartado Projects de GitHub. En nuestro caso, tenemos 3 tableros cuyos nombres coinciden con los nombres de los módulos de Decide que nuestro equipo ha modificado. 
+* **id** se corresponde con el id de la issue que GitHub asigna automáticamente cuando esta es creada. 
 
 **Ejemplo.** Imaginemos que creamos una una issue en el tablero **censo** que consiste en **añadir una nueva funcionalidad** al módulo censo. Una vez que creamos la funcionalidad, GitHub le asigna el identificador **28**. Por tanto, el nombre de la rama será feature/censo-28
 
