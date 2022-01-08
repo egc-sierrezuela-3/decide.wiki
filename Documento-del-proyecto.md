@@ -139,10 +139,36 @@ En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
+El proceso de desarrollo seguido 
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+Para el desarrollo del proyecto todos los miembros del equipo han utilizado el sistema operativo Ubuntu 20.04. Todo el equipo ha optado por el uso de máquinas virtuales mediante VirtualBox salvo Lucía Torres Gómez, quien utiliza Ubuntu mediante un disco duro externo. 
+
+Durante el desarrollo del proyecto se han utilizado las siguientes herramientas y tecnologías:
+
+* **Git**. Git se ha utilizado como sistema de control de versiones. 
+* **GitHub**. Esta herramienta se ha utilizado como repositorio de código. Con GitHub hemos realizado también la gestión de incidencias gracias al apartado "Projects", en el que se pueden crear diversos tableros. 
+* **GitHub Actions**. Esta herramienta se ha empleado para crear el servidor de integración continua. 
+* **Heroku**, para realizar el despliegue de la aplicación. 
+* **Docker**, para desplegar la aplicación mediante contenedores y aislar las diferentes partes del sistema. 
+* **Postgres**. Se ha utilizado como base de datos de la aplicación. 
+
+El lenguaje de programación ha sido Python y se han utilizado los siguientes módulos en estas versiones:
+* Django: 2.0
+* pycryptodome: 3.6.6
+* djangorestframework: 3.7.7
+* django-cors-headers: 2.1.0
+* requests: 2.18.4
+* django-filter: 1.1.0
+* psycopg2: 2.8.4
+* django-rest-swagger: 2.2.0
+* coverage: 4.5.2
+* django-nose: 1.4.6
+* jsonnet: 0.12.1
+
+Para desarrollar el código del proyecto todos los miembros del equipo han utilizado el IDE Visual Studio Code y la extensión de Python para poder ejecutar el código sin errores. 
+
+
 
  ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
