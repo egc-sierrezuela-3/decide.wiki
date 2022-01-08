@@ -165,7 +165,7 @@ El lenguaje de programación ha sido Python y se han utilizado los siguientes m�
 * django-rest-swagger: 2.2.0
 * coverage: 4.5.2
 * django-nose: 1.4.6
-* jsonnet: 0.12.1
+* jsonnet: 0.12.1                                                                                                                                                  
 Además, se ha instalado la librería de selenium y el navegador web Chromium junto con el driver chromedriver para realizar pruebas de navegación.
 
 Para desarrollar el código del proyecto todos los miembros del equipo han utilizado el IDE Visual Studio Code y la extensión de Python para poder ejecutar el código sin errores. 
