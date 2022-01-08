@@ -1,10 +1,8 @@
 Para la gestión de commits, el equipo egc-sierrezuela-3 ha seguido una plantilla que cuenta con el siguiente formato:
 
 
-> Título                                                                                                                                                          
-                                                                                                                                                   
-> Descripción                                                                                                                                                
-                                                                                                                                                    
+> Título                                                                                                                                                                                                                                                                                                        
+> Descripción                                                                                                                                                                                                                                                                                             
 > Apellidos, Nombre <@usuariogithub>
 
 * El título debe estar en mayúsculas y debe describir correctamente qué se ha realizado.
