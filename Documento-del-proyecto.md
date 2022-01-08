@@ -74,6 +74,21 @@ El sistema Decide se divide en varios módulos, tal y como define Wadobo en este
 
 * **Visualizaciones de resultados.** Por último, el módulo de visualización se encarga de representar los resultados del post-procesado. 
 
+A continuación se resume brevemente las relaciones entre los distintos módulos:
+
+* El eje central del sistema decide es el módulo de votaciones. Todos los módulos dependen de él en algún aspecto.
+
+* El módulo de autenticación está relacionado con cabina y censo, los cuales también están estrechamente relacionados con el módulo de votación. Se debe comprobar que la persona que va a votar mediante la cabina ha iniciado sesión en la aplicación y que, además, se encuentra censada en la votación correspondiente. 
+
+* El módulo de cabina, a su vez, depende del módulo de almacenamiento. El almacenamiento, como se ha explicado previamente, guarda el resultado votado en la cabina de votación de manera cifrada. El módulo MixNet recoge los votos del almacenamiento y los descifra de manera que no se sepa las opciones que han votado las personas.  
+
+* Por último, el post-procesado recoge los recuentos realizados sobre la votación pertinente y utiliza un método determinado para producir el resultado final. Gracias al post-procesado, el módulo de visualizer muestra los resultados de la votación de alguna manera (gráfica, tablas, estadísticas…).
+
+El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales sobre los módulos de **censo, votación y visualización****,** tal y como se detalla en el siguiente apartado. 
+
+#### Incrementos funcionales
+
+##### Módulo de censo
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
