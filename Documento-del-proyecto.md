@@ -1,5 +1,3 @@
-# Documento del proyecto
-
 ## Nombre del proyecto: decide-part-sierrezuela-3
 * Grupo de clase: 2
 * Curso: 4º Ingeniería de Software
