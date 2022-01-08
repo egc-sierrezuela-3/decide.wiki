@@ -44,7 +44,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 El sistema desarrollado se trata de una aplicación derivada de la plataforma de voto electrónico Decide, ubicado en [este repositorio](https://github.com/wadobo/decide) 
 
-Tal y como se menciona en dicho repositorio, Decide “se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible”. 
+Tal y como se menciona en dicho repositorio, Decide _“se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible”_. 
 
 ### Descripción a nivel arquitectónico
 Decide es una aplicación desarrollada en Python mediante el framework Django, siguiendo una estructura arquitectónica muy similar al patrón Modelo-Vista-Controlador (MVC). En el caso de Decide se sigue un patrón basado en Model-Template-View (MTV), en el que los modelos sirven para acceder a la información, las Views almacenan la lógica y tratan la información de los modelos y las Templates se utilizan para mostrar la información al usuario. Los modelos se encuentran en el archivo models.py, las views en el archivo views.py y las templates en la carpeta templates.
