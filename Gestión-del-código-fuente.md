@@ -40,7 +40,7 @@ El equipo ha establecido las siguientes reglas cuando se realizan operaciones re
 * Para volcar el contenido de la rama master del proyecto a una rama del repositorio padre se seguirá el procedimiento explicado en el anterior punto. Bajo ningún concepto se puede realizar merge de un máster a otro. 
 
 ## Proceso de gestión del código fuente 
-En este apartado se describe el proceso **completo **de gestión de código fuente, desde la creación analizando para ello varias casuísticas:
+En este apartado se describe el proceso **completo** de gestión de código fuente, analizando para ello varias casuísticas:
 
 ### Casuística 1. Merge de una rama de tipo feature/test a develop
 
