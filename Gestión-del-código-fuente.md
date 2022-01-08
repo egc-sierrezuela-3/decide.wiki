@@ -4,13 +4,13 @@ En este documento se detalla los tipos de ramas que se utilizan en el proyecto, 
 ## Tipos de ramas 
 En nuestro proyecto se han utilizado los siguientes tipos de ramas:
 
-* Rama master. La rama master representa la rama principal que contiene la versión actual y estable del proyecto. 
+* **Rama master.** La rama master representa la rama principal que contiene la versión actual y estable del proyecto. 
 
-* Rama develop. La rama develop es similar a master aunque, como se verá en la sección _Push y merge de ramas_, es una rama que recibirá las actualizaciones de las otras ramas. La rama develop, al igual que la rama master, contiene la versión actual y estable del proyecto. 
+* **Rama develop.** La rama develop es similar a master aunque, como se verá en la sección _Push y merge de ramas_, es una rama que recibirá las actualizaciones de las otras ramas. La rama develop, al igual que la rama master, contiene la versión actual y estable del proyecto. 
 
-* Rama feature. Las ramas de tipo feature se utilizan para desarrollar las distintas funcionalidades del proyecto, así como las propuestas de cambio y tareas como despliegue en docker, heroku, etc. Las propuestas de cambio se pueden dar debido a fallos encontrados o ajustes de funcionalidades. Por cada tarea que implique desarrollar una funcionalidad o realizar una propuesta de cambio existirá una rama de tipo feature.
+* **Rama feature.** Las ramas de tipo feature se utilizan para desarrollar las distintas funcionalidades del proyecto, así como las propuestas de cambio y tareas como despliegue en docker, heroku, etc. Las propuestas de cambio se pueden dar debido a fallos encontrados o ajustes de funcionalidades. Por cada tarea que implique desarrollar una funcionalidad o realizar una propuesta de cambio existirá una rama de tipo feature.
 
-* Rama test. Las ramas de tipo test se utilizan para realizar pruebas sobre las funcionalidades desarrolladas. Por cada funcionalidad desarrollada existirá una rama de tipo test. 
+* **Rama test.** Las ramas de tipo test se utilizan para realizar pruebas sobre las funcionalidades desarrolladas. Por cada funcionalidad desarrollada existirá una rama de tipo test. 
 
 ## Nombrado de ramas 
 
