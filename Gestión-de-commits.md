@@ -2,9 +2,9 @@ Para la gestión de commits, el equipo egc-sierrezuela-3 ha seguido una plantill
 
 
 > TITULO                                                                                                                                                          
-> LINEA EN BLANCO                                                                                                                                                    
+                                                                                                                                                   
 > DESCRIPCIÓN DEL COMMIT                                                                                                                                                
-> LINEA EN BLANCO                                                                                                                                                    
+                                                                                                                                                    
 > Apellidos, Nombre <@usuariogithub>
 
 * El título debe estar en mayúsculas y debe describir correctamente qué se ha realizado.
