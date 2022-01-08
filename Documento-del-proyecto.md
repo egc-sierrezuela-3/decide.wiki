@@ -40,7 +40,7 @@ Tal y como se ha mencionado anteriormente, la aplicación ha sido desarrollada m
 3. La plantilla recibe los datos de la vista y muestra el resultado producido por la vista.
 
 ### 2. Componentes del sistema
-El sistema Decide se divide en varios módulos, tal y como define Wadobo en este [documento]:(https://github.com/wadobo/decide/blob/master/doc/subsistemas.md)
+El sistema Decide se divide en varios módulos, tal y como define Wadobo en este [documento](https://github.com/wadobo/decide/blob/master/doc/subsistemas.md):
 
 * **Autenticación.** Módulo que permite iniciar sesión a los votantes a la hora de votar. 
 
