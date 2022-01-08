@@ -14,7 +14,7 @@
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/egc-sierrezuela-3/decide) 
-* [Sistema desplegado](https://sierrezuela3-decide.herokuapp.com/) 
+* [Sistema desplegado](https://sierrezuela3-decide.herokuapp.com/admin) 
 * [Gestión de incidencias](https://github.com/egc-sierrezuela-3/decide/wiki/Gestión-de-Incidencias) 
 * [Diario del equipo](https://github.com/egc-sierrezuela-3/decide/wiki/Diario-del-Equipo) 
 * [Documento del proyecto](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto)
