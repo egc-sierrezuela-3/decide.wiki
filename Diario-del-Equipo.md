@@ -4,17 +4,17 @@
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
 * García Cáceres María (https://github.com/margarcac1)
-* Gutierrez Ceballos Pablo (https://github.com/pabgutceb)
+* Gutiérrez Ceballos Pablo (https://github.com/pabgutceb)
 * Parrado Gordón Raúl (https://github.com/raupargor)
 * Roldán Cadena Jesús (https://github.com/jesrolcad)
 * Torres Gómez Lucía (https://github.com/luctorgom)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 8
+* Total de reuniones: 9
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 8
+* Total de reuniones virtuales: 9
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 9h
+* Total de tiempo empleado en reuniones virtuales: 12h
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
@@ -70,6 +70,11 @@ sobre el proyecto.
 * Acuerdos tomados:
   * Acuerdo 2021-07-01: Se ha revisado el estado del proyecto y con ello las tareas que no se revisaron en la anterior reunión. Se han aprobado todos los incrementos realizados sobre el proyecto.  
   * Acuerdo 2021-07-02: Se ha acordado la fecha para realizar la última revisión del proyecto.
+
+## ACTA 2021-08
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Acuerdos tomados:
+  * Acuerdo 2021-08-01: Se ha acordado el abandono voluntario del miembro Pablo Gutiérrez del proyecto. Se ha re-asignado el trabajo que tenía asignado.  
 
 ## ACTA 2022-01
 * Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
