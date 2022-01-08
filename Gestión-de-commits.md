@@ -1,7 +1,7 @@
 Para la gestión de commits, el equipo egc-sierrezuela-3 ha seguido una plantilla que cuenta con el siguiente formato:
 
 
-TITULO
+> TITULO
 LINEA EN BLANCO 
 DESCRIPCIÓN DEL COMMIT 
 LINEA EN BLANCO 
