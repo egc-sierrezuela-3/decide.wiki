@@ -1,4 +1,4 @@
-La gestión del código fuente del equipo egc-sierrezuela-3 se llevará a cabo mediante el sistema de control de versiones Git. El repositorio de código del equipo se encuentra en GitHub y se encuentra disponible en [este enlace.](https://github.com/egc-sierrezuela-3/decide
+La gestión del código fuente del equipo egc-sierrezuela-3 se llevará a cabo mediante el sistema de control de versiones Git. El repositorio de código del equipo se encuentra en GitHub y se encuentra disponible en [este enlace](https://github.com/egc-sierrezuela-3/decide
 En este documento se detalla los tipos de ramas que se utilizan en el proyecto, así como la política de nombrado y las operaciones sobre ramas. 
 
 ## Tipos de ramas 
