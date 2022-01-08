@@ -53,7 +53,27 @@ Tal y como se ha mencionado anteriormente, la aplicación ha sido desarrollada m
 
 1. El usuario realiza una petición HTTP a través de una url ubicada en el archivo urls.py 
 2. Esta url está asociada a una vista (view), la cual se encarga de procesar la petición. Para ello, utiliza el modelo para leer/escribir datos  y después produce una respuesta HTTP, enviando los datos pertinentes a una template (view).
-3. La plantilla recibe los datos de la vista y muestra el resultado producido por la vista. 
+3. La plantilla recibe los datos de la vista y muestra el resultado producido por la vista.
+
+### Componentes del sistema
+El sistema Decide se divide en varios módulos, tal y como define Wadobo en este [documento]:(https://github.com/wadobo/decide/blob/master/doc/subsistemas.md)
+
+* **Autenticación.** Módulo que permite iniciar sesión a los votantes a la hora de votar. 
+
+* **Censo.** Módulo que registra las personas que pueden votar en una votación. 
+
+* **Votaciones.** Este módulo se encarga de crear las votaciones y sus características.
+
+* **Cabina de votación.** La cabina de votación muestra la interfaz para votar. 
+
+* **Almacenamiento de votos cifrados.** El almacenamiento de votos se encarga de guardar los votos cifrados en una base de datos. 
+
+* **Recuento / MixNet.** El módulo de MixNet también está bastante relacionado con el cifrado de votos. Tal y como menciona Wadobo, una mixnet es “una red de ordenadores que generarán una clave compartida para cifrar los votos”. Por tanto, un voto será descifrado para recuento cuando todos los componentes de la mixnet se pongan de acuerdo.
+
+* **Post-procesado.** El post-procesado recoge los valores calculados por el módulo de recuento y los transforma en un resultado.
+
+* **Visualizaciones de resultados.** Por último, el módulo de visualización se encarga de representar los resultados del post-procesado. 
+
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
