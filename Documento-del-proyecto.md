@@ -84,7 +84,7 @@ A continuación se resume brevemente las relaciones entre los distintos módulos
 
 * Por último, el post-procesado recoge los recuentos realizados sobre la votación pertinente y utiliza un método determinado para producir el resultado final. Gracias al post-procesado, el módulo de visualizer muestra los resultados de la votación de alguna manera (gráfica, tablas, estadísticas…).
 
-El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales sobre los módulos de **censo, votación y visualización****,** tal y como se detalla en el siguiente apartado. 
+El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales sobre los módulos de **censo, votación y visualización,** tal y como se detalla en el siguiente apartado. 
 
 ### Incrementos funcionales
 
