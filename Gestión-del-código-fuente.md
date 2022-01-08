@@ -38,3 +38,30 @@ El equipo ha establecido las siguientes reglas cuando se realizan operaciones re
 * Para volcar el contenido de las ramas feature o test a develop, la persona creará una pull request donde asignará, como mínimo, a un revisor. Este revisor será el responsable de aprobar o denegar los cambios. Si los aprueba, el propio revisor realizará el merge hacia develop. 
 
 * Para volcar el contenido de la rama master del proyecto a una rama del repositorio padre se seguirá el procedimiento explicado en el anterior punto. Bajo ningún concepto se puede realizar merge de un máster a otro. 
+
+## Proceso de gestión del código fuente 
+En este apartado se describe el proceso **completo **de gestión de código fuente, desde la creación analizando para ello varias casuísticas:
+
+### Casuística 1. Merge de una rama de tipo feature/test a develop
+
+1. Crear la rama de tipo feature o test a partir de develop y siguiendo a la nomenclatura de nombrado acordada.
+2. Añadir los commits necesarios siguiendo el formato de la plantilla del equipo. 
+3. Realizar la operación push para subir la rama con los nuevos cambios. 
+4. Crear una pull request en dirección a develop que describa los cambios realizados. 
+5. Asignar la pull request a un revisor. 
+6. El revisor aprueba o deniega la pull request y realiza un comentario. Si acepta, seguir a paso 7. Si deniega, volver a paso 3. 
+7. Se realiza merge y se vuelcan los cambios a develop.
+
+### Casuística 2. Merge de develop a master
+Suponiendo que la rama develop está creada y actualizada:
+1. Crear una pull request en dirección a master que describa el contenido que se desea introducir.
+2. Asignar la pull request a un revisor.
+3. El revisor aprueba o deniega la pull request y realiza un comentario. Si acepta, seguir a paso 4. Si deniega, añadir los commits necesarios y repetir el paso.
+4. Se realiza merge y se vuelcan los cambios a master.
+
+### Casuística 3. Merge de master del repositorio hijo a rama del repositorio padre para realizar integración.
+1. Crear, en el repositorio padre, una rama a partir de develop con la nomenclatura acordada entre los grupos que van a integrar. 
+2. Crear una pull request en dirección a la rama anterior que describa el contenido que se desea introducir.
+Asignar la pull request a un revisor.
+3. El revisor aprueba o deniega la pull request y realiza un comentario. Si acepta, seguir a paso 4. Si deniega, realizar los pasos explicados en las casuísticas 1 y 2.
+4. Se realiza merge y se vuelcan los cambios a la rama de integración.
