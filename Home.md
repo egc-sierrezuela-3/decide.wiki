@@ -7,7 +7,7 @@
 | Miembro | Implicación |
 | ------------- | ------------- |
 | García Cáceres María (https://github.com/margarcac1) | [10] |
-| Gutierrez Ceballos Pablo (https://github.com/pabgutceb) | [1-10] |
+| Gutiérrez Ceballos Pablo (https://github.com/pabgutceb) | [1-10] |
 | Parrado Gordón Raúl (https://github.com/raupargor) | [10] |
 | Roldán Cadena Jesús (https://github.com/jesrolcad) | [10] |
 | Torres Gómez Lucía (https://github.com/luctorgom)  | [10] |
