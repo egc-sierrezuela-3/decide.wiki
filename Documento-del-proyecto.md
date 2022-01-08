@@ -171,69 +171,69 @@ A continuación se explica cómo se ha instalado el sistema Decide en los equipo
 
 ### Instalación del sistema Decide
 Creamos una carpeta y accedemos con la consola de comandos a ella
-`mkdir proyecto`
+`mkdir proyecto`                                                                                                                                                                              
 `cd proyecto`
 
 A continuación debemos crear el entorno virtual que utilizaremos:
  `sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev`
 
 Clonamos en local el proyecto y accedemos a él
-`Git clone https://github.com/egc-sierrezuela-3/decide.git`
+`Git clone https://github.com/egc-sierrezuela-3/decide.git`                                                                                                            
 `cd decide/decide`
 
 Creamos un usuario decide y una base de datos para que guarden nuestra información:
-`sudo su - postgres`
-`psql -c “create user decide with password ‘decide’”`
-`psql -c “create database decide owner decide”`
-`exit`
+`sudo su - postgres`                                                                                                                                             
+`psql -c “create user decide with password ‘decide’”`                                                                                                                                             
+`psql -c “create database decide owner decide”`                                                                                                                                             
+`exit`                                                                                                                                             
 
 instalamos el contenido del requirements.txt
-`pip install -r requirements.txt`
+`pip install -r requirements.txt`                                                                                                                                             
 
 Para ejecutar el programa es necesario poseer un archivo local_setting.py localizado en decide/decide que contega:
 ALLOWED_HOSTS = ["*"]
 
 # Modules in use, commented modules that you won't use
-`MODULES = [`
-    `'authentication',`
-    `'base',`
-    `'booth',`
-    `'census',`
-    `'mixnet',`
-    `'postproc',`
-    `'store',`
-    `'visualizer',`
-    `'voting',`
-`]`
+`MODULES = [
+    'authentication',
+    'base',
+    'booth',
+    'census',
+    'mixnet',
+    'postproc',
+    'store',
+    'visualizer',
+    'voting',
+]
 
-`BASEURL = 'http://localhost:8000'`
+BASEURL = 'http://localhost:8000'
 
-`APIS = {`
-    `'authentication': BASEURL,`
-    `'base': BASEURL,`
-    `'booth': BASEURL,`
-    `'census': BASEURL,`
-    `'mixnet': BASEURL,`
-    `'postproc': BASEURL,`
-    `'store': BASEURL,`
-    `'visualizer': BASEURL,`
-    `'voting': BASEURL,`
-`}`
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
 
 
-`DATABASES = {`
-    `'default': {`
-        `'ENGINE': 'django.db.backends.postgresql',`
-        `'NAME': 'decide',`
-        `'USER': 'decide',`
-        `'PASSWORD': 'decide',`
-        `'HOST': '127.0.0.1',`
-        `'PORT': '5432',`
-    `}`
-`}`
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decide',
+        'USER': 'decide',
+        'PASSWORD': 'decide',
+        'HOST': '127.0.0.1',
+        'PORT': '5432',
+    }
+}
 
-`# number of bits for the key, all auths should use the same number of bits`
-`KEYBITS = 256`
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256`
 
 
  ## Ejercicio de propuesta de cambio
