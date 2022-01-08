@@ -18,9 +18,9 @@
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-* [Nombre del equipo](yo quese.com): breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+* [Sierrezuela-part-1](https://github.com/egc-sierrezuela1/decide ): El grupo sierrezuela-part-1 ha añadido nuevos tipos de postprocesado (5 en total). Nuestro equipo, para ello, ha tenido que realizar cambios en el modelo Voting y Question. Estos cambios en post-procesado han afectado también al módulo de cabina de votación, que ha sido cambiado por el grupo sierrezuela-1. Asimismo, al depender directamente de post-procesado, el  módulo visualizer, perteneciente a nuestro grupo, también ha sufrido cambios a la hora de mostrar los resultados de las votaciones.
+
+* [Sierrezuela-part-2](https://github.com/egc-sierrezuela-2/decide): Nuestro grupo ha añadido filtros en el panel de administración de censo que permiten filtrar los censos por sexo o por edad del votante. Para ello, el grupo sierrezuela-part-2 ha tenido que modificar el modelo User, realizando cambios al módulo authentication. Concretamente, el grupo sierrezuela-2 modificó el modelo User para añadirle los atributos sexo, edad, región y dirección ip.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
