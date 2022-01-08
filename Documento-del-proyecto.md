@@ -191,7 +191,7 @@ instalamos el contenido del requirements.txt
 `pip install -r requirements.txt`                                                                                                                                             
 
 Para ejecutar el programa es necesario poseer un archivo local_setting.py localizado en decide/decide que contega:
-`ALLOWED_HOSTS = ["*"]
+```ALLOWED_HOSTS = ["*"]
 
 MODULES = [
     'authentication',
@@ -230,7 +230,7 @@ DATABASES = {
         'PORT': '5432',
     }
 }
-KEYBITS = 256`
+KEYBITS = 256```
 
 
  ## Ejercicio de propuesta de cambio
