@@ -230,7 +230,8 @@ DATABASES = {
         'PORT': '5432',
     }
 }
-KEYBITS = 256```
+KEYBITS = 256
+```
 
 
  ## Ejercicio de propuesta de cambio
