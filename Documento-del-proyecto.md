@@ -86,9 +86,56 @@ A continuación se resume brevemente las relaciones entre los distintos módulos
 
 El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales sobre los módulos de **censo, votación y visualización****,** tal y como se detalla en el siguiente apartado. 
 
-#### Incrementos funcionales
+### Incrementos funcionales
 
-##### Módulo de censo
+### Exportación de censo
+La funcionalidad de exportación de censo permite guardar en un archivo csv los censos que el usuario desee. Para acceder a esta funcionalidad es imprescindible que el usuario tenga el rol de administrador. 
+
+Esta función se encuentra accesible en  /admin/census/census. Una vez que el usuario administrador accede ahí, para utilizar esta funcionalidad deberá seleccionar los censos que desea exportar y acto seguido selecciona en el desplegable “actions” la funcionalidad de exportar censo. 
+
+Tras realizar la acción de exportar censo, se descargará en el equipo del usuario un archivo denominado “censo.csv” con los censos seleccionados. El archivo presenta la información en estructura de columnas. La primera columna se denomina “Id votante” y la segunda columna se denomina “Id votación”. Las filas siguientes representan los pares id del votante e id de la votación que se seleccionaron en la lista de censos del panel de administración. 
+
+### Importación de censo
+Análogamente, se ha desarrollado una funcionalidad que consiste en la importación de censos. Esta funcionalidad, al igual que la anterior, se encuentra en el panel de administración de censos (admin/census/census) y es imprescindible que el usuario tenga el rol de administrador. 
+
+El usuario administrador selecciona los censos que desea eliminar y a continuación elige los nuevos censos que quiere importar mediante la acción “Import census” del desplegable. Tras ello, el usuario será redirigido a una vista en la que deberá seleccionar el archivo de los censos que quiere importar en el formato indicado, teniendo en cuenta que no puede insertar censos que hagan referencias a votaciones o usuarios que no estén almacenados en la base de datos. 
+
+Si todo va bien, al realizar la importación de censos, el usuario obtendrá un mensaje de éxito con los censos que se han importado. Por el contrario, si el usuario ha intentado importar un archivo con el formato erróneo o con datos incorrectos, será avisado.
+
+### Validación de creación de censos
+Como se ha mencionado en la funcionalidad anterior, la importación de censos requiere que los datos que se pretenden importar correspondan a votaciones y usuarios ya existentes en la base de datos. Para garantizar esto se ha realizado una validación del formulario de creación de censos que se encuentra en el panel de administrador. 
+
+La validación de creación de censos se encarga de comprobar si los ids que hacen referencia a la votación y a los usuarios existen en la base de datos. Si ese es el caso, el censo se creará correctamente. Sin embargo, si se introducen ids que no se corresponden con votaciones o usuarios ya existentes, entonces el usuario administrador será avisado y no se creará el censo correspondiente. 
+
+### Filtro de censos por edad o sexo
+Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido la implementación de filtros de edad o sexo.  De esta manera, un usuario administrador podrá filtrar los censos por votación (opción original del sistema Decide) por sexo “Hombre”, “Mujer” u “Otro” y por edad “18-30 años”, “31-50 años” y “+50 años”. Para este incremento funcional nuestro equipo se ha tenido que integrar con el equipo egc-sierrezuela-2, que se ha encargado de modificar el módulo de autenticación. Concretamente, entre otras tareas, realizó una modificación del modelo User de Django, añadiéndole una relación OneToOne a otra entidad denominada “Persona”, la cual posee los atributos edad, dirección ip, región y sexo. 
+
+Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/census, y para acceder a ella es fundamental que el usuario tenga roles de administrador. Una vez que acceda al panel de administración de censo deberá elegir el filtro que desea aplicar en el panel de la derecha, pudiendo combinar si lo desea varios filtros, como por ejemplo filtrar por votación y edad. 
+
+### Elección de tipo de post-procesado en la votación
+
+### Soporte para preguntas múltiples en votación
+
+### Enlace personalizado para votar 
+
+### Mostrar información en tiempo real en visualización de resultados 
+Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. La funcionalidad titulada como “visualización en tiempo real” permite conocer datos de las votaciones mientras se encuentran en progreso, por lo que saber cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
+
+Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /visualizer/id-votación. Dependiendo del estado de la votación que queremos visualizar, podremos ver tres posibilidades:
+
+* Si la votación todavía no se ha iniciado mostrará el título de la votación y en el campo estado indicará que la votación no ha comenzado.
+
+* Si la votación se encuentra en progreso se mostrará el estado, el número de personas censadas en esa votación, el porcentaje de participación y el número de votos totales.
+
+* Si la votación está finalizada se indicará en el estado y se mostrarán los resultados obtenidos.
+
+
+
+### Pintado de gráficas en visualización
+Esta implementación consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) concretamente lo aprendido a través de esta [página](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
+En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
+
+
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
