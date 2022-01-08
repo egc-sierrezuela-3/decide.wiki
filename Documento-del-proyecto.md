@@ -19,7 +19,7 @@ Tenga en cuenta los siguientes comentarios generales:
 
 | Miembro del equipo| Horas 	| Commits| LoC| Test| Issues| Incremento|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| García Cáceres | XX | XX | XX | XX | XX | XX |
+| García Cáceres María| XX | XX | XX | [5](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [7](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Módulo visualización](https://github.com/egc-sierrezuela-3/decide/projects/3) |
 | Gutierrez Ceballos Pablo | XX | XX | XX | XX | XX | XX |
 | Parrado Gordón Raúl | XX | XX | XX | XX | XX | XX |
 | Roldán Cadena Jesús | XX | XX | XX | XX | XX | XX |
