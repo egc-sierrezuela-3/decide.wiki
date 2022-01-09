@@ -23,7 +23,34 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Sierrezuela-part-2](https://github.com/egc-sierrezuela-2/decide): Nuestro grupo ha añadido filtros en el panel de administración de censo que permiten filtrar los censos por sexo o por edad del votante. Para ello, el grupo sierrezuela-part-2 ha tenido que modificar el modelo User, realizando cambios al módulo authentication. Concretamente, el grupo sierrezuela-2 modificó el modelo User para añadirle los atributos sexo, edad, región y dirección ip.
 
 ## Resumen ejecutivo
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+Egc-sierrezuela-3 parte de la herramienta de votaciones Decide como base. En él, se han desarrollado diferentes incrementos funcionales, como parte de la asignatura Evolución y Gestión de la Configuración.
+
+Nuestro equipo se ha dedicado a mejorar los subsistemas de Decide: censo, visualización y votación. Estas mejoras se definieron en el M1, y se tomaron las propuestas de mejora tanto de ideas originales como del documento de posibles tareas que ofrece la wiki de la asignatura. Estos incrementos funcionales se detallan en el apartado Incrementos Funcionales del Documento-del-proyecto, a continuación, incluimos un resumen de los mismos:
+
+[Exportación de censo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#31-exportación-de-censo): La funcionalidad de exportación de censo permite guardar en un archivo csv los censos que el usuario desee. Para acceder a esta funcionalidad es imprescindible que el usuario tenga el rol de administrador.
+
+[Importación de censo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#32-importación-de-censo): Esta funcionalidad permite importar un censo completo dado un archivo csv con el formato indicado, existe una vista en la cual se importa un archivo .csv y este es importado al censo.
+
+[Validación de creación de censos](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#33-validación-de-creación-de-censos): La validación de creación de censos se encarga de comprobar si los ids que hacen referencia a la votación y a los usuarios existen en la base de datos. Si ese es el caso, el censo se creará correctamente
+
+[Filtro de censos por edad o sexo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#34-filtro-de-censos-por-edad-o-sexo): Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido la implementación de filtros de edad o sexo. De esta manera, un usuario administrador podrá filtrar los censos por votación (opción original del sistema Decide) por sexo “Hombre”, “Mujer” u “Otro” y por edad “18-30 años”, “31-50 años” y “+50 años”. 
+
+[Elección de tipo de post-procesado en la pregunta de una votación](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#35-elección-de-tipo-de-post-procesado-en-la-pregunta-de-una-votación): Esta funcionalidad consiste añadir un cambio en el modelo de Question dentro del módulo Voting para poder elegir el tipo de postprocesado a aplicar en el recuento de los votos de dicha pregunta.
+
+[Mostrar información en tiempo real en visualización de resultados](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#37-mostrar-información-en-tiempo-real-en-visualización-de-resultados): Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. Conocer cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
+
+[Pintado de gráficas en visualización](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto/_edit#38-pintado-de-gráficas-en-visualización): Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso de una manera mucho más visual.
+
+### Herramientas usadas para la medición de las métricas
+
+**GitHub**. Se ha usado para obtener los commits y las incidencias de los miembros del equipo, además, podemos conocer los incrementos funcionales también accediendo al apartado Projects de GitHub.
+
+### Integración con otros equipos
+
+La integración con otros equipos viene detallada en el apartado Integración con otros equipos del Documento-del-proyecto. Como resumen, debemos conocer que nos hemos integrado con 2 equipos, por lo que nuestro proyecto es de tipo Part. Estos equipos tienen desplegados sus proyectos individuales en sus respectivos repositorios Sierrezuela-part-1 y Sierrezuela-part-2, y la integración se ha realizado en el proyecto general llamado egc-sierrezuela.
+
+Los cambios realizados en los módulos realizados por estos equipos han afectado a los módulos cabina de votación y visualización, además, se han realizado cambios en el modelo User que también se han tenido que integrar.
+
 
 ## Descripción del sistema
 El sistema desarrollado se trata de una aplicación derivada de la plataforma de voto electrónico Decide, ubicado en este [repositorio](https://github.com/wadobo/decide) 
