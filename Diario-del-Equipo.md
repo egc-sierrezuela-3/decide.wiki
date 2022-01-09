@@ -77,7 +77,7 @@ sobre el proyecto.
   * Acuerdo 2021-08-01: Se ha acordado el abandono voluntario del miembro Pablo Gutiérrez del proyecto. Se ha re-asignado el trabajo que tenía asignado.  
 
 ## ACTA 2022-01
-* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
   * Acuerdo 2022-01-01: Se ha revisado el estado final del proyecto y con ello las tareas que no se revisaron en la anterior reunión.
   * Acuerdo 2022-01-02: Se ha acordado no realizar nuevos cambios sobre el proyecto. 
