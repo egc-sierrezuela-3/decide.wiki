@@ -11,7 +11,7 @@ Se han creado 4 tipos de etiqueta según el tipo, origen, prioridad y localizaci
 
 ## Tipo : Indica en qué consiste la tarea a realizar
 
-* Funcionality: La tarea implica la creación o mejora de una funcionalidad. La issue será cerrada cuando el sistema cuente con la nueva funcionalidad o mejora.
+* Functionality: La tarea implica la creación o mejora de una funcionalidad. La issue será cerrada cuando el sistema cuente con la nueva funcionalidad o mejora.
 
 * Bug: La tarea consiste en arreglar un bug detectado en el sistema. La issue será cerrada cuando el error haya sido resuelto.
 
