@@ -58,8 +58,6 @@ El sistema Decide se divide en varios módulos, tal y como define Wadobo en este
 
 * **Visualizaciones de resultados.** Por último, el módulo de visualización se encarga de representar los resultados del post-procesado. 
 
-
-***
 ![Relación entre modulos](https://user-images.githubusercontent.com/73033204/148678467-16190f7a-8592-438f-982a-971db23b8691.png)
 
 A continuación se resume brevemente las relaciones entre los distintos módulos:
