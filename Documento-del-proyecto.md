@@ -75,6 +75,8 @@ El equipo egc-sierrezuela-3 se ha encargado de realizar incrementos funcionales 
 ### 3.1. Exportación de censo
 La funcionalidad de exportación de censo permite guardar en un archivo csv los censos que el usuario desee. Para acceder a esta funcionalidad es imprescindible que el usuario tenga el rol de administrador. 
 
+![Imagen de exportar](https://user-images.githubusercontent.com/73033204/148677937-f733127e-69fc-44f3-81e6-d3c45c2f63ed.png)
+
 Esta función se encuentra accesible en  /admin/census/census. Una vez que el usuario administrador accede ahí, para utilizar esta funcionalidad deberá seleccionar los censos que desea exportar y acto seguido selecciona en el desplegable “actions” la funcionalidad de exportar censo. 
 
 Tras realizar la acción de exportar censo, se descargará en el equipo del usuario un archivo denominado “censo.csv” con los censos seleccionados. El archivo presenta la información en estructura de columnas. La primera columna se denomina “Id votante” y la segunda columna se denomina “Id votación”. Las filas siguientes representan los pares id del votante e id de la votación que se seleccionaron en la lista de censos del panel de administración. 
