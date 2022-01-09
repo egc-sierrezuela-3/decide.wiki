@@ -131,9 +131,41 @@ En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer
 ![Imagen grafica](https://user-images.githubusercontent.com/73033204/148678163-5d76af05-ed9f-4062-bc9f-6f48fcc61859.png)
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-El proceso de desarrollo seguido 
+Para gestionar el desarrollo de nuestro proyecto hemos utilizado la herramienta [Github](https://github.com/). Github permite poder centralizar un repositorio remoto de fácil acceso para todos nuestros miembros y, en nuestro caso, facilita mucho el desarrollo al ya estar familiarizados con él. Permite la creación de diferentes ramas totalmente independientes entre sí, por lo hemos podido definir que cada funcionalidad o prueba nueva implementada se llevaría a cabo en una rama. 
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+Para desarrollar el proyecto se han creado issues. Cada issue representa una tarea a realizar, que puede ser redactar documentación, desarrollar o testear una funcionalidad, realizar un despliegue, etc. 
+Al inicio del proyecto, el equipo creó una serie de tableros en el apartado Projects de nuestro repositorio de GitHub. Estos tableros representan los módulos de Decide sobre los que hemos desarrollado nuevos incrementos funcionales. El tablero “Voting” se ha utilizado también para almacenar las issues relacionadas con la documentación del proyecto o con tareas relacionadas con el despliegue de la aplicación.
+Una vez que estos tableros fueron creados, se definió el [proceso de gestión de incidencias] (https://github.com/egc-sierrezuela-3/decide/wiki/Gesti%C3%B3n-de-Incidencias), en el que se detalla la creación y gestión de incidencias. En cada tablero se crearon diferentes columnas que representaban los estados de las issues:
+
+* **Module ideas:** Las issues contenidas en esta columna son ideas no vinculantes que surgieron en la primera reunión que tuvo el equipo. Son tareas que dependiendo de la duración del proyecto pueden ser abordadas o no.
+
+* **To do:** Son tareas que se deben realizar obligatoriamente. Antes de pasar a la siguiente columna, deben ser asignadas. 
+
+* **In progress:** Estado en el que se encuentran las tareas en desarrollo y poseen una asignación a una persona concreta.
+
+* **Review:** Estado en el que se encuentran las tareas que han finalizado su implementación pero necesitan de una revisión por parte de una persona distinta a la que lo ha realizado para asegurar que la tarea ha sido completada con éxito. 
+
+* **Done:** Estado de las tareas finalizadas correctamente y que no necesitan más trabajo.
+
+A continuación se define el proceso de desarrollo que ha seguido **cada funcionalidad** realizada en el proyecto:
+En primer lugar se crea la incidencia relacionada con la funcionalidad. Si es una idea se crea en la columna “Module Ideas”, mientras que si es una tarea obligatoria se crea directamente en el tablero “To Do” y se asigna a una persona, tal y como se ha explicado previamente. La issue debe contar con un título breve, una descripción y una serie de etiquetas que permitan clasificarla de diferentes maneras, tal y como se describe en nuestro  [proceso de gestión de incidencias] (https://github.com/egc-sierrezuela-3/decide/wiki/Gesti%C3%B3n-de-Incidencias)
+
+A partir de este punto, supongamos que la tarea es obligatoria de realizar, por lo que se encuentra en la columna “To Do”. Cuando la persona asignada empieza a trabajar en esa issue, entonces debe moverla al estado “In Progress”. Asimismo, tal y como se ha descrito en nuestro [proceso de gestión del código fuente] (https://github.com/egc-sierrezuela-3/decide/wiki/Gesti%C3%B3n-del-c%C3%B3digo-fuente), el responsable deberá crear una rama para trabajar en ella. Para ello, debe tener el repositorio clonado en su equipo.
+
+Una vez que el desarrollador ha terminado su tarea y ha subido su rama correspondiente, creará una pull request hacia la rama develop, en la que explica el trabajo realizado y moverá su tarea a la columna “In Review”. Además, en la pull request asignará a un revisor que se encargará de comprobar que la tarea ha sido completada con éxito. 
+El revisor es el rol que se encarga de aprobar o denegar los cambios. Para informar de su decisión, el revisor dejará un breve comentario en la pull request, tal y como se puede ver en la siguiente imagen. 
+
+Si el revisor acepta los cambios, entonces debe aceptar el merge hacia la rama develop. Una vez que se ha producido la aceptación del trabajo realizado en la tarea, entonces su responsable debe cambiar su estado a “Done” y cerrar la issue. 
+Sin embargo, si el revisor deniega los cambios, se realizarán los cambios pertinentes y se volverá a subir la rama. Este paso se repetirá hasta que el revisor no apruebe los cambios desarrollados. 
+
+Una vez que la funcionalidad se encuentra en develop, comienza su etapa de testeo. Para ello, se realiza un proceso análogo al que se ha explicado previamente: se crea la tarea en la que se detalla la funcionalidad que se quiere probar, el desarrollador crea una nueva rama a partir de develop, realiza el trabajo correspondiente, sube su rama, crea la pull request y espera a que el revisor acepte el trabajo realizado. 
+Una vez que se ha realizado el merge hacia develop, la funcionalidad ya está lista para ser transferida a la rama máster del proyecto. Si la rama develop se encuentra en un estado estable, entonces se creará una pull request hacia máster, en la que se volverá a asignar a un revisor. 
+Una vez que el contenido de develop se encuentra en máster, entonces se procede a realizar la integración con el resto de equipos. Para ello, se creará una pull request de máster hacia una rama de integración del repositorio padre. Esta rama de integración debe ser creada a partir de la rama develop del repositorio en el que se va a integrar. Una vez que el contenido de máster está en esa rama, se creará una issue en la columna “To Do”. Para comenzar con la integración, la issue debe ser movida al estado “In Progress”. El resto del proceso hasta la finalización de la tarea es análogo al previamente explicado. 
+
+Para aquellas tareas que son de documentación el proceso es bastante similar al anterior, aunque lógicamente no se han creado pull requests, sino que la documentación ha sido directamente revisada en la wiki.
+
+
+## Entorno de desarrollo 
 Para el desarrollo del proyecto todos los miembros del equipo han utilizado el sistema operativo Ubuntu 20.04. Todo el equipo ha optado por el uso de máquinas virtuales mediante VirtualBox salvo Lucía Torres Gómez, quien utiliza Ubuntu mediante un disco duro externo. 
 
 Durante el desarrollo del proyecto se han utilizado las siguientes herramientas y tecnologías:
