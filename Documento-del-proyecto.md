@@ -133,11 +133,37 @@ Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido
 Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/census, y para acceder a ella es fundamental que el usuario tenga roles de administrador. Una vez que acceda al panel de administración de censo deberá elegir el filtro que desea aplicar en el panel de la derecha, pudiendo combinar si lo desea varios filtros, como por ejemplo filtrar por votación y edad. 
 
 ### 3.5. Elección de tipo de post-procesado en la pregunta de una votación
-Esta funcionalidad consiste añadir un cambio en el modelo de Question dentro del módulo Voting para poder elegir el tipo de postprocesado a aplicar en el recuento de los votos de dicha pregunta. Se ha realizar para 
+Esta funcionalidad consiste en añadir un cambio en el modelo de Question dentro del módulo Voting para poder elegir el tipo de postprocesado a aplicar en el recuento de los votos de dicha pregunta. Su finalidad es la preparación del módulo para la integración con el módulo Postproc y así poder realizar distintos tipos de recuentos según se desee al crear una votación.
+En el modelo de Question se añade un nuevo atributo llamado type que será un IntegerField con un campo Choices que contiene los distintos tipos de postprocesado a integrar: Identity, D’Hont, Borda, Sainte Lague y Equality. Por defecto, se elegirá el postprocesado D’Hont al crear una pregunta.
 
 ### 3.6. Soporte para preguntas múltiples en votación (Sin Finalizar)
+El modelo de Voting también fue modificado para poder crear votaciones con múltiples preguntas. La relación con Question pasó a ser un ManyToManyField y era posible la creación de votaciones con 1 o más preguntas, con sus respectivos tipos de postprocesado. 
 
-### 3.7. Mostrar información en tiempo real en visualización de resultados 
+Al comienzo de la integración con los módulos Booth y Postproc, se preparó la cabina para mostrar todas las preguntas de una votación, se modificó el módulo Store para almacenar correctamente los votos de las múltiples preguntas y se adaptaron los métodos Tally y Do Postproc del módulo Voting. Tras todos estos cambios, detectamos que por alguna razón que aún desconocemos, el decrypt de los votos no funcionaba correctamente, por lo que no era posible hacer el recuento de la votación. 
+
+Tras muchos intentos y horas de pruebas, decidimos conjuntamente con el equipo egc-sierrezuela-1, abandonar esta funcionalidad e integrar las votaciones de preguntas simples con los distintos tipos de postprocesado.
+
+Todo el trabajo realizado para esta funcionalidad, finalmente no acabada, pueden encontrarse en la rama Booth del repositorio común egc-sierrezuela/decide.
+
+### 3.7. Enlaces personalizados para votar
+Esta funcionalidad crea un nuevo atributo en el modelo de Voting llamado url del tipo URLField. La finalidad de este cambio era tener una url personalizada de acceso a la cabina de votación. En lugar de acceder a través de /booth/{voting_id}, hacerlo a través de /booth/tu-color-preferido por ejemplo. 
+
+Este incremento funcional lo estaba llevando a cabo un compañero que abandonó la asignatura por lo que nunca llegó a integrarse con el módulo Booth para poder ser utilizado correctamente.
+Soporte para integración con Cabina y Postprocesado 
+Inicialmente, no se planificó ninguna modificación más en el módulo Voting pero al realizar la integración con los módulos Booth y Postproc se realizaron varios cambios que se describen a continuación.
+
+El método do_postproc se adapta a los diferentes tipos de postprocesado según el tipo de postprocesado elegido en la pregunta. Recuenta los votos de cada opción y recoge los datos necesarios y en el formato requerido para realizar correctamente la función de postprocesado correspondiente.
+
+Además, para el postprocesado Equality, también llamado Paridad o Ley de Paridad, se crean dos nuevos atributos en el modelo Voting para almacenar el recuento de votos femenino (tallyM) y el masculino (tallyH). Ambos son de tipo JSONField, al igual que el tally inicial de la votación. 
+
+Para realizar los dos nuevos tally se crean 3 nuevas funciones:
+
+* get_votes_equality: Recoge todos los votos de una votación y los devuelve integros con todos los datos, ya que necesitamos acceder al voter_id de cada voto para comprobar su sexo. Para el resto de postprocesados, con obtener los votos como la tupla a y b, es suficiente.
+
+* tally_votes_H y tally_votes_M: Ambas funciones filtran los votos por sexo, Hombre o Mujer y los añaden a una lista auxiliar. Esta lista es recorrida para coger la tupla a y b de cada voto que será procesada posteriormente al igual que el tally original (Shuffle, Decrypt). Finalmente devuelven el tallyH y el tallyM respectivamente.
+
+
+### 3.8. Mostrar información en tiempo real en visualización de resultados 
 Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. La funcionalidad titulada como “visualización en tiempo real” permite conocer datos de las votaciones mientras se encuentran en progreso, por lo que saber cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
 
 ![Imagen tiempo real](https://user-images.githubusercontent.com/73033204/148678136-bc85e486-9615-4c15-8dbb-aca03cef79d9.png)
@@ -152,7 +178,7 @@ Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /v
 
 
 
-### 3.8. Pintado de gráficas en visualización
+### 3.9. Pintado de gráficas en visualización
 Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) y lo aprendido de esta [web](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
 En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
 ![Imagen grafica](https://user-images.githubusercontent.com/73033204/148678163-5d76af05-ed9f-4062-bc9f-6f48fcc61859.png)
