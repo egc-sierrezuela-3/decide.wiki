@@ -105,9 +105,10 @@ Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido
 
 Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/census, y para acceder a ella es fundamental que el usuario tenga roles de administrador. Una vez que acceda al panel de administración de censo deberá elegir el filtro que desea aplicar en el panel de la derecha, pudiendo combinar si lo desea varios filtros, como por ejemplo filtrar por votación y edad. 
 
-### 3.5. Elección de tipo de post-procesado en la votación
+### 3.5. Elección de tipo de post-procesado en la pregunta de una votación
+Esta funcionalidad consiste añadir un cambio en el modelo de Question dentro del módulo Voting para poder elegir el tipo de postprocesado a aplicar en el recuento de los votos de dicha pregunta. Se ha realizar para 
 
-### 3.6. Soporte para preguntas múltiples en votación
+### 3.6. Soporte para preguntas múltiples en votación (Sin Finalizar)
 
 ### 3.7. Mostrar información en tiempo real en visualización de resultados 
 Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. La funcionalidad titulada como “visualización en tiempo real” permite conocer datos de las votaciones mientras se encuentran en progreso, por lo que saber cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
