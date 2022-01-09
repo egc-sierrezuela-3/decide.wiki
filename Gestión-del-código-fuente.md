@@ -22,7 +22,7 @@ Según las definiciones del apartado anterior, en el proyecto coexisten ramas de
 
 **Ejemplo.** Imaginemos que creamos una una issue en el tablero **censo** que consiste en **añadir una nueva funcionalidad** al módulo censo. Una vez que creamos la funcionalidad, GitHub le asigna el identificador **28**. Por tanto, el nombre de la rama será feature/censo-28
 
-Para las ramas de tipo feature que consistan, por ejemplo, en realizar tareas de despliegue, se seguirá la siguiente nomenclatura: `feature/nombredescriptivo-id`, donde **nombredescriptivo **es un nombre que describa para qué se va a utilizar esa rama. Por ejemplo, si vamos a desplegar la aplicación en Heroku y el id de la issue es 9, nuestra rama se podría llamar feature/heroku-9 o feature/despliegueheroku-9. 
+Para las ramas de tipo feature que consistan, por ejemplo, en realizar tareas de despliegue, se seguirá la siguiente nomenclatura: `feature/nombredescriptivo-id`, donde **nombredescriptivo** es un nombre que describa para qué se va a utilizar esa rama. Por ejemplo, si vamos a desplegar la aplicación en Heroku y el id de la issue es 9, nuestra rama se podría llamar feature/heroku-9 o feature/despliegueheroku-9. 
 
 
 ## Operaciones sobre ramas  
