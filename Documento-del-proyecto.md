@@ -86,6 +86,8 @@ Análogamente, se ha desarrollado una funcionalidad que consiste en la importaci
 
 El usuario administrador selecciona los censos que desea eliminar y a continuación elige los nuevos censos que quiere importar mediante la acción “Import census” del desplegable. Tras ello, el usuario será redirigido a una vista en la que deberá seleccionar el archivo de los censos que quiere importar en el formato indicado, teniendo en cuenta que no puede insertar censos que hagan referencias a votaciones o usuarios que no estén almacenados en la base de datos. 
 
+![Imagen de importar](https://user-images.githubusercontent.com/73033204/148678049-9f44f3ee-984c-4e19-b4e6-79a2a7b7fe3f.png)
+
 Si todo va bien, al realizar la importación de censos, el usuario obtendrá un mensaje de éxito con los censos que se han importado. Por el contrario, si el usuario ha intentado importar un archivo con el formato erróneo o con datos incorrectos, será avisado.
 
 ### 3.3. Validación de creación de censos
@@ -96,6 +98,8 @@ La validación de creación de censos se encarga de comprobar si los ids que hac
 ### 3.4. Filtro de censos por edad o sexo
 Otro incremento funcional que se ha realizado sobre el módulo de censos ha sido la implementación de filtros de edad o sexo.  De esta manera, un usuario administrador podrá filtrar los censos por votación (opción original del sistema Decide) por sexo “Hombre”, “Mujer” u “Otro” y por edad “18-30 años”, “31-50 años” y “+50 años”. Para este incremento funcional nuestro equipo se ha tenido que integrar con el equipo egc-sierrezuela-2, que se ha encargado de modificar el módulo de autenticación. Concretamente, entre otras tareas, realizó una modificación del modelo User de Django, añadiéndole una relación OneToOne a otra entidad denominada “Persona”, la cual posee los atributos edad, dirección ip, región y sexo. 
 
+![Imagen filtros](https://user-images.githubusercontent.com/73033204/148678097-886c0406-f3a4-4224-996d-38dcfe73011c.png)
+
 Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/census, y para acceder a ella es fundamental que el usuario tenga roles de administrador. Una vez que acceda al panel de administración de censo deberá elegir el filtro que desea aplicar en el panel de la derecha, pudiendo combinar si lo desea varios filtros, como por ejemplo filtrar por votación y edad. 
 
 ### 3.5. Elección de tipo de post-procesado en la votación
@@ -104,7 +108,7 @@ Esta funcionalidad, al igual que las anteriores, se encuentra en /admin/census/c
 
 ### 3.7. Mostrar información en tiempo real en visualización de resultados 
 Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. La funcionalidad titulada como “visualización en tiempo real” permite conocer datos de las votaciones mientras se encuentran en progreso, por lo que saber cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
-
+![Imagen tiempo real](https://user-images.githubusercontent.com/73033204/148678136-bc85e486-9615-4c15-8dbb-aca03cef79d9.png)
 Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /visualizer/id-votación. Dependiendo del estado de la votación que queremos visualizar, podremos ver tres posibilidades:
 
 * Si la votación todavía no se ha iniciado mostrará el título de la votación y en el campo estado indicará que la votación no ha comenzado.
@@ -118,7 +122,7 @@ Para acceder a esta funcionalidad se debe iniciar una votación y dirigirse a /v
 ### 3.8. Pintado de gráficas en visualización
 Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso. Para realizar la representación se ha utilizado [Charts](https://www.chartjs.org/) y lo aprendido de esta [web](https://code.tutsplus.com/es/tutorials/getting-started-with-chartjs-line-and-bar-charts--cms-28384) 
 En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
-
+![Imagen grafica](https://user-images.githubusercontent.com/73033204/148678163-5d76af05-ed9f-4062-bc9f-6f48fcc61859.png)
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 El proceso de desarrollo seguido 
