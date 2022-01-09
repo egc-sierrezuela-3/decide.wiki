@@ -1,12 +1,12 @@
 La gestión del código fuente del equipo egc-sierrezuela-3 se llevará a cabo mediante el sistema de control de versiones Git. El repositorio de código del equipo se encuentra en GitHub y se encuentra disponible en [este enlace.](https://github.com/egc-sierrezuela-3/decide)
-En este documento se detalla los tipos de ramas que se utilizan en el proyecto, así como la política de nombrado y las operaciones sobre ramas. 
+En este documento se detalla los tipos de ramas que se utilizan en el proyecto, así como la política de nombrado, las operaciones sobre las ramas y, por último, varios escenarios prácticos.
 
 ## Tipos de ramas 
 En nuestro proyecto se han utilizado los siguientes tipos de ramas:
 
 * **Rama master.** La rama master representa la rama principal que contiene la versión actual y estable del proyecto. 
 
-* **Rama develop.** La rama develop es similar a master aunque, como se verá en la sección _Push y merge de ramas_, es una rama que recibirá las actualizaciones de las otras ramas. La rama develop, al igual que la rama master, contiene la versión actual y estable del proyecto. 
+* **Rama develop.** La rama develop es similar a master aunque, como se verá en la sección _Operaciones sobre ramas_, es una rama que recibirá las actualizaciones de las otras ramas. La rama develop, al igual que la rama master, contiene la versión actual y estable del proyecto. 
 
 * **Rama feature.** Las ramas de tipo feature se utilizan para desarrollar las distintas funcionalidades del proyecto, así como las propuestas de cambio y tareas como despliegue en docker, heroku, etc. Las propuestas de cambio se pueden dar debido a fallos encontrados o ajustes de funcionalidades. Por cada tarea que implique desarrollar una funcionalidad o realizar una propuesta de cambio existirá una rama de tipo feature.
 
