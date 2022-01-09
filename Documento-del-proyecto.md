@@ -22,10 +22,10 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 
 * [Sierrezuela-part-2](https://github.com/egc-sierrezuela-2/decide): Nuestro grupo ha añadido filtros en el panel de administración de censo que permiten filtrar los censos por sexo o por edad del votante. Para ello, el grupo sierrezuela-part-2 ha tenido que modificar el modelo User, realizando cambios al módulo authentication. Concretamente, el grupo sierrezuela-2 modificó el modelo User para añadirle los atributos sexo, edad, región y dirección ip.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 El sistema desarrollado se trata de una aplicación derivada de la plataforma de voto electrónico Decide, ubicado en este [repositorio](https://github.com/wadobo/decide) 
 
 Tal y como se menciona en dicho repositorio, Decide _“se trata de un proyecto educativo, pensado para el estudio de sistemas de votación, por lo que prima la simplicidad por encima de la eficiencia cuando sea posible”_. 
