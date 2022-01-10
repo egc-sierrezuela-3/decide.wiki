@@ -3,7 +3,7 @@ En el siguiente documento se define el proceso de gestión de incidencias que se
 # Plantilla de Issue
 La **creación de cada Issue** conllevará los siguientes pasos:
 1. Título de la issue: Definición concisa y clara de la tarea a realizar.
-2. Descripción de la issue: Explicación completa de en qué consiste la tarea a realizar.
+2. Descripción de la issue: Explicación completa de en qué consiste la tarea a realizar. En el caso en el que la issue sea sobre un fallo, la descripción debe contener qué problema se produce, los pasos que permiten reproducir dicho problema y datos adicionales como información sobre el despliegue del sistema, fotos con traza de errores...
 3. Labels: Etiquetar correctamente la issue según las etiquetas definidas por el equipo.
 
 # Etiquetas disponibles para las issues
