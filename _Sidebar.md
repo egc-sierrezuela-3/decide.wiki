@@ -4,4 +4,4 @@
 * [Gestión de commits](https://github.com/egc-sierrezuela-3/decide/wiki/Gesti%C3%B3n-de-commits)
 * [Diario del equipo](Diario-del-Equipo)
 * [Documento del proyecto](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto)
-
+* [Modelo de portada](https://github.com/egc-sierrezuela-3/decide/wiki/Modelo-de-portada)
