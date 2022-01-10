@@ -9,11 +9,11 @@
 
 | Miembro del equipo| Horas 	| Commits| LoC| Test| Issues| Incremento|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| García Cáceres María| XX | 32 | 436 | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Mostrar datos en tiempo real, pintado de gráficas en visualizer](https://github.com/egc-sierrezuela-3/decide/projects/3) |
+| García Cáceres María| 74 | 32 | 436 | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Mostrar datos en tiempo real, pintado de gráficas en visualizer](https://github.com/egc-sierrezuela-3/decide/projects/3) |
 | Gutierrez Ceballos Pablo | 1 | 1 | 60 |  | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | [URL personalizada en votaciones](https://github.com/egc-sierrezuela-3/decide/projects/2) |
-| Parrado Gordón Raúl | XX | 20 | 1107 |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | [Importación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
-| Roldán Cadena Jesús | XX | 15 | 595 | 8 | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | [Exportación de censo, filtrados de sexo y edad en censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
-| Torres Gómez Lucía | XX | 21 | 925 |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | [Múltiples preguntas en votaciones, tipo de post-procesado en votación](https://github.com/egc-sierrezuela-3/decide/projects/2), [validación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| Parrado Gordón Raúl | 72 | 20 | 1107 |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | [Importación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| Roldán Cadena Jesús | 73 | 15 | 595 | 8 | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | [Exportación de censo, filtrados de sexo y edad en censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| Torres Gómez Lucía | 75 | 21 | 925 |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | [Múltiples preguntas en votaciones, tipo de post-procesado en votación](https://github.com/egc-sierrezuela-3/decide/projects/2), [validación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
 
 
 ## Integración con otros equipos
