@@ -12,7 +12,7 @@
 | García Cáceres María| XX | XX | XX | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [7](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Módulo visualización](https://github.com/egc-sierrezuela-3/decide/projects/3) |
 | Gutierrez Ceballos Pablo | XX | 1 | XX | 0 | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | 0 |
 | Parrado Gordón Raúl | XX | XX | XX | XX | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | XX |
-| Roldán Cadena Jesús | XX | XX | XX | XX | [16](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | XX |
+| Roldán Cadena Jesús | XX | XX | XX | XX | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | XX |
 | Torres Gómez Lucía | XX | XX | XX | XX | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | XX |
 
 
