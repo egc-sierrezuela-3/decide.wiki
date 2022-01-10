@@ -48,11 +48,17 @@ un gran impacto en el proyecto.
 # Estado de Issues
 
 El estado de las issues irá siendo modificado en el projects. Columnas disponibles:
-* Module ideas: Posibles tareas a realizar en el proyecto.
-* To do: Tareas que se van a realizar pero aún no se han iniciado.
+* Module ideas: Posibles tareas a realizar en el proyecto. Se tratan de ideas no vinculantes, es decir, ideas que no son obligatorias de realizar. 
+* To do: Tareas que se deben realizar pero aún no se han iniciado.
 * In progress: La tarea está siendo realizada.
 * In review: La tarea debe ser revisada por un miembro distinto al que la ha realizado.
 * Done: La tarea ha sido completada.
 
-Cada issue será asignada a uno o más miembros para su realización y cada miembro será responsable de sus
-tareas.
+# Escenario práctico de gestión de incidencias 
+Supongamos que un miembro del equipo ha tenido una idea sobre un nuevo incremento funcional, aunque no sabe si se podrá desarrollar por falta de tiempo, por lo que decide crear una issue en la columna `"Module Ideas"`, asignándole un título, descripción y una serie de etiquetas, tal y como se ha descrito anteriormente. 
+
+Unos días después, el equipo decide abordar dicha tarea. En ese momento, se debe pasar la tarjeta a la columna `"To Do"`, y debe ser asignada a un miembro del equipo. No necesariamente debe ser asignada al creador de la tarea, ni esta persona debe ser obligatoriamente quien asigne la tarea a otra persona. Imaginemos que el miembro del equipo Raúl decide abordar esa tarea, aunque aún no la quiere empezar, por lo que en ese caso se asigna la tarea pero la deja la tarea en la columna `"To Do"`. 
+
+En un momento determinado, Raúl decide trabajar en esa tarea. Por ello, la mueve a la columna `"In Progress"`. Cuando termine esa tarea, al ser un incremento funcional, crea una pull request y la asigna a un revisor. En ese momento, mueve la tarea a la columna `"Review"`. Una vez que el revisor aprueba el trabajo realizado, él o Raúl se encargará de mover la tarjeta a la columna `"Done"`, y la cerrará, dando por finalizado el trabajo. Aunque el trabajo sea denegado, la tarjeta seguirá en la columna `Review`, y el revisor deberá estar pendiente de las modificaciones realizadas, para así valorar de nuevo si la tarea finaliza o no. 
+
+Se puede dar el caso en el que Raúl necesite ayuda en su tarea debido a que esta sea muy compleja o larga. En ese caso, añadirá la etiqueta "help wanted" a la tarjeta, y una o más personas se asignarán a la tarea. 
