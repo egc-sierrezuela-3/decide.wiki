@@ -336,9 +336,56 @@ Accedemos a la URL que muestra por consola y ya tendríamos nuestra aplicación 
 
 
  ## Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+El ejercicio de cambio que vamos a presentar es modificar el módulo votaciones para aplicar distintos métodos de postprocesado. El equipo egc-sierrezuela-1 se encargará de realizar los cambios pertinentes en los módulos Booth y Postproc, mientras que el equipo egc-sierrezuela-3 los realizará en los módulos Voting y Visualización. Vamos a contar todo el proceso desde la parte del equipo egc-sierrezuela-3.
+En primer lugar, se crea la [issue](https://github.com/egc-sierrezuela-3/decide/issues/21), siguiendo el modelo de gestión de incidencias, que describe el cambio a realizar en el tablero de projects adecuado, en este caso Votaciones. La tarea se etiqueta correctamente: _functionality_, _location:backend_, _priority:medium_ y  _type:internal_. También es asignada al integrante encargado de llevarla a cabo, en este caso Lucía Torres Gómez y pasa del estado To do inicial al estado In progress.
+A continuación procedemos a clonar el proyecto para comenzar a trabajar. Para ello abrimos una terminal y realizamos los siguientes pasos:
+1. Creamos un entorno virtual de python y entramos en él.
+```$ python3 -m venv python3EnvDec
+$ source python3EnvDec/bin/activate
+```
+2. Creamos un directorio y clonamos el proyecto en él.
+```$ mkdir decide-sierrezuela-3
+$ cd decide-sierrezuela-3
+$ git clone https://github.com/egc-sierrezuela-3/decide.git
+```
+3. Entramos en decide/decide, creamos la rama para la issue con la nomenclatura correcta (tipo-issue/modulo-id_issue) y nos situamos en ella.
+```$ git checkout -b feature/voting-21
+$ git branch #Para asegurarnos que nos hemos cambiado correctamente
+```
+4. Preparamos el entorno para utilizar decide.
+```$ cd .. #Volvemos una carpeta atrás donde está requirements.txt
+$ pip install -r requirements.txt
+$ sudo su - postgres
+$ psql -c “create user decide with password ‘decide’”
+$ psql -c “create database decide owner decide”
+$ exit
+$ cd decide #Entramos en decide
+$ ./manage.py migrate #Migramos la base de datos
+$ ./manage.py createsuperuser  #Creamos un superusuario
+$ ./manage.py runserver  #Para runnear la aplicación
+```
+Ahora ya podemos comenzar a trabajar. Realizar los cambios que deseemos e ir haciendo commits cuando creamos convenientes. Recordamos que los commits recomendados son atómicos, para poder describir correctamente el cambio y tener trazabilidad de ello. Los comandos a utilizar son los siguientes:
+```$ git add . #Añadir todos los archivos al staged area
+$ git commit #Commitear los cambios siguiendo la plantilla adecuada.
+$ git push #En caso de que se quiera actualizar la rama remota.
+```
+Recordamos que antes de hacer commit, es conveniente revisar que no se suban archivos no necesarios como los de configuración, si no están definidos en el gitignore previamente.
 
- ## Conclusiones y trabajo futuro
+Todo lo descrito anteriormente, será la forma de trabajo durante todo el proyecto. El entorno virtual una vez configurado no será necesario volver a repetir el proceso. 
+
+Una vez finalizada la issue, pasará a In review y será supervisada por otro compañero. Por último, pasará a Done y se cerrará la issue.
+
+Esta funcionalidad, para que pueda ser utilizada, debe ser integrada como hemos mencionado anteriormente con los compañeros de egc-sierrezuela-1. Como el resto del equipo egc-sierrezuela-3 necesita que Voting siga funcionando para el correcto desarrollo de sus issues, crearemos una pull request de nuestra rama a una rama dedicada únicamente a la integración, llamada _feature/booth-voting-6_. 
+
+Por su parte, el equipo egc-sierrezuela-1, creará sus issues y las desarrollará con su propia metodología. Cuando su trabajo esté completado pasarán esa información también a la rama de integración mencionada anteriormente.
+
+Una vez que todo el contenido de la rama de integración funcione correctamente y haya sido probada, se realizará una pull request a la rama develop para integrar la nueva funcionalidad con el resto del proyecto. Un compañero que no haya participado en esta integración, se descargará la rama y comprobará el correcto funcionamiento de la misma. Si se detectara algún error, se debería de crear una nueva issue con la estructura necesaria y explicando cómo reproducir paso a paso el error.
+
+Una vez que la rama develop haya alcanzado una versión estable, funcional y posea todas aquellas implementaciones y pruebas necesarias, se realizará una pull a la rama principal del proyecto, la rama master. Se realizará una review a todas las funcionalidades implementadas y si todo funciona correctamente, se aprobará la pull y el contenido de la rama master se actualizará.
+
+
+
+## Conclusiones y trabajo futuro
 El equipo egc-sierrezuela-3 se muestra satisfecho, de manera general, sobre el trabajo realizado y los resultados obtenidos. Nos gustaría destacar tanto el proceso de gestión de incidencias como el proceso de gestión del código fuente, ya que estos han sido claves para conseguir los objetivos propuestos. 
 
 Por un lado, el uso de etiquetas y descripciones para las issues ha sido fundamental a la hora de organizar y clasificar el trabajo. Aunque el uso de etiquetas no pueda parecer útil, gracias a ello el equipo ha sabido distinguir y acotar muy bien el trabajo que había que realizar en cada tarea. Asimismo, redactar las descripciones de las tareas nos ha ayudado a conocer los detalles necesarios para que estas fueran realizadas con éxito. Nos gustaría destacar este aspecto ya que nuestro equipo ha trabajado en otros proyectos previamente en los que no se ha llevado a cabo un proceso de gestión de incidencias, por lo que surgían muchas contradicciones y conflictos a la hora de ejecutar las tareas.
