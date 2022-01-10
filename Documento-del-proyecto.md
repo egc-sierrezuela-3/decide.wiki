@@ -342,8 +342,10 @@ Accedemos a la URL que muestra por consola y ya tendríamos nuestra aplicación 
 
 
  ## Ejercicio de propuesta de cambio
-El ejercicio de cambio que vamos a presentar es modificar el módulo votaciones para aplicar distintos métodos de postprocesado. El equipo egc-sierrezuela-1 se encargará de realizar los cambios pertinentes en los módulos Booth y Postproc, mientras que el equipo egc-sierrezuela-3 los realizará en los módulos Voting y Visualización. Vamos a contar todo el proceso desde la parte del equipo egc-sierrezuela-3.
-En primer lugar, se crea la [issue](https://github.com/egc-sierrezuela-3/decide/issues/21), siguiendo el modelo de gestión de incidencias, que describe el cambio a realizar en el tablero de projects adecuado, en este caso Votaciones. La tarea se etiqueta correctamente: _functionality_, _location:backend_, _priority:medium_ y  _type:internal_. También es asignada al integrante encargado de llevarla a cabo, en este caso Lucía Torres Gómez y pasa del estado To do inicial al estado In progress.
+El ejercicio de propuesta de cambio que vamos a presentar es modificar el módulo votaciones para aplicar distintos métodos de postprocesado. El equipo egc-sierrezuela-1 se encargará de realizar los cambios pertinentes en los módulos Booth y Postproc, mientras que el equipo egc-sierrezuela-3 los realizará en los módulos Voting y Visualización. Vamos a contar todo el proceso desde la perspectiva del equipo egc-sierrezuela-3.
+
+En primer lugar, se crea la [issue](https://github.com/egc-sierrezuela-3/decide/issues/21), siguiendo el proceso de gestión de incidencias, que describe el cambio a realizar en el tablero de projects adecuado, en este caso Votaciones. La tarea se etiqueta correctamente: _functionality_, _location:backend_, _priority:medium_ y  _type:internal_. También es asignada al integrante encargado de llevarla a cabo, en este caso Lucía Torres Gómez y pasa del estado `To Do` inicial al estado `In progress`.
+
 A continuación procedemos a clonar el proyecto para comenzar a trabajar. Para ello abrimos una terminal y realizamos los siguientes pasos:
 1. Creamos un entorno virtual de python y entramos en él.
 ```$ python3 -m venv python3EnvDec
@@ -370,24 +372,24 @@ $ ./manage.py migrate #Migramos la base de datos
 $ ./manage.py createsuperuser  #Creamos un superusuario
 $ ./manage.py runserver  #Para runnear la aplicación
 ```
-Ahora ya podemos comenzar a trabajar. Realizar los cambios que deseemos e ir haciendo commits cuando creamos convenientes. Recordamos que los commits recomendados son atómicos, para poder describir correctamente el cambio y tener trazabilidad de ello. Los comandos a utilizar son los siguientes:
+Ahora ya podemos comenzar a trabajar. Se realizarán los cambios que deseemos, creando commits cuando creamos convenientes. Recordamos que los commits deberían ser atómicos para poder describir correctamente el cambio y tener trazabilidad de ello. Los comandos a utilizar son los siguientes:
 ```$ git add . #Añadir todos los archivos al staged area
 $ git commit #Commitear los cambios siguiendo la plantilla adecuada.
 $ git push #En caso de que se quiera actualizar la rama remota.
 ```
-Recordamos que antes de hacer commit, es conveniente revisar que no se suban archivos no necesarios como los de configuración, si no están definidos en el gitignore previamente.
+Antes de hacer commit, es conveniente revisar que no se suban archivos no necesarios como los de configuración, si no están definidos en el gitignore previamente.
 
-Todo lo descrito anteriormente, será la forma de trabajo durante todo el proyecto. El entorno virtual una vez configurado no será necesario volver a repetir el proceso. 
+El proceso definido anteriormente será la forma de trabajo del equipo durante todo el proyecto. No será necesario repetir el proceso de creación de entornos virtuales una vez que hayamos configurado el nuestro. 
 
-Una vez finalizada la issue, pasará a In review y será supervisada por otro compañero. Por último, pasará a Done y se cerrará la issue.
+Una vez finalizada la issue, esta pasará a la columna `In review` y será supervisada por otro compañero. Por último, cuando se acepte el trabajo realizado, la issue pasará al estado `Done` y se cerrará la issue.
 
-Esta funcionalidad, para que pueda ser utilizada, debe ser integrada como hemos mencionado anteriormente con los compañeros de egc-sierrezuela-1. Como el resto del equipo egc-sierrezuela-3 necesita que Voting siga funcionando para el correcto desarrollo de sus issues, crearemos una pull request de nuestra rama a una rama dedicada únicamente a la integración, llamada _feature/booth-voting-6_. 
+Como hemos mencionado al comienzo de esta sección, para que esta funcionalidad pueda ser utilizada debe ser integrada con los compañeros de egc-sierrezuela-1. Como el resto del equipo egc-sierrezuela-3 necesita que Voting siga funcionando para el correcto desarrollo de sus issues, crearemos una pull request de nuestra rama a una rama dedicada únicamente a la integración, llamada _feature/booth-voting-6_. 
 
-Por su parte, el equipo egc-sierrezuela-1, creará sus issues y las desarrollará con su propia metodología. Cuando su trabajo esté completado pasarán esa información también a la rama de integración mencionada anteriormente.
+Por su parte, el equipo egc-sierrezuela-1, creará sus issues y las desarrollará siguiendo su propio proceso de gestión de incidencias y del código fuente. Cuando su trabajo esté completado pasarán esa información también a la rama de integración mencionada anteriormente.
 
-Una vez que todo el contenido de la rama de integración funcione correctamente y haya sido probada, se realizará una pull request a la rama develop para integrar la nueva funcionalidad con el resto del proyecto. La issue pasará en el tablero de la columna _In Progress_ a _In Review_. Un compañero que no haya participado en esta integración, se descargará la rama y comprobará el correcto funcionamiento de la misma. Si se detectara algún error, se debería de crear una nueva issue con la estructura necesaria y explicando cómo reproducir paso a paso el error. Si todo funciona correctamente, se aprobará la pull y la issue pasará a la columna _Done_ y será cerrada.
+Una vez que todo el contenido de la rama de integración funcione correctamente y haya sido probada, se realizará una `pull request` a la rama `develop `para integrar la nueva funcionalidad con el resto del proyecto. La issue pasará en el tablero de la columna `In Progress` a `In Review`. Un compañero que no haya participado en esta integración se descargará la rama y comprobará el correcto funcionamiento de la misma. En el caso en el que se detecte algún error, se creará una nueva issue con la estructura necesaria. Será fundamental explicar cómo reproducir paso a paso el error. Si todo funciona correctamente, se aprobará la pull y la issue pasará a la columna `Done` y será cerrada.
 
-Una vez que la rama develop haya alcanzado una versión estable, funcional y posea todas aquellas implementaciones y pruebas necesarias, se realizará una pull a la rama principal del proyecto, la rama master. Se realizará una review a todas las funcionalidades implementadas y si todo funciona correctamente, se aprobará la pull y el contenido de la rama master se actualizará.
+Una vez que la rama `develop` haya alcanzado una versión estable y posea todas aquellas implementaciones y pruebas necesarias, se realizará una `pull request` a la rama principal del proyecto, la rama `master`. Se realizará una review a todas las funcionalidades implementadas y si todo funciona correctamente, se aprobará la `pull request` y el contenido de la rama `master` se actualizará.
 
 
 ## Conclusiones y trabajo futuro
@@ -408,5 +410,7 @@ Debido a la falta de tiempo, nuestro equipo tenía ideas que finalmente no han s
 * En relación con el punto anterior, se podría haber implementado una funcionalidad que permitiera reutilizar los censos desde la propia aplicación. Esto se puede realizar de manera indirecta con la funcionalidad de importación de censos, aunque para ello es necesario importar un archivo con un formato determinado que debe estar guardado en el equipo local. 
 
 * En cuanto al módulo de visualizaciones, en un futuro se podrían añadir filtros que permitieran generar gráficos o tablas estadísticas de las votaciones según las características de los votantes. Por ejemplo, si la votación se ha realizado a personas de varias ciudades de España, se podría implementar una funcionalidad que permitiera ver el porcentaje de personas de cada ciudad que ha votado. Otro ejemplo podría ser el análisis estadístico de los resultados según el género de los votantes. 
+
+* Finalmente, tal y como se ha mencionado en el apartado de _Incrementos Funcionales_, de cara a futuros proyectos se propone terminar la integración de la implementación de múltiples preguntas de votación con los módulos de cabina y post-procesado. De este modo se conseguirían votaciones más elaboradas y se podrían realizar votaciones de varias preguntas sobre un mismo tema. 
 
 Finalmente, como conclusión general, estamos satisfechos con la gestión interna realizada en nuestro equipo, aunque de cara al futuro será fundamental estudiar nuevas formas de trabajo en proyectos que impliquen la participación de un mayor número de personas, para así evitar (o al menos mitigar) los problemas anteriormente descritos.
