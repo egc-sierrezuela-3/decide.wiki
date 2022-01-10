@@ -17,7 +17,9 @@ Se han creado 4 tipos de etiqueta según el tipo, origen, prioridad y localizaci
 
 * Documentation: La tarea consiste en redactar un documento útil para el proyecto. La issue será cerrada cuando el documento ha sido revisado por un integrante distinto al que ha realizado la tarea.
 
-	
+* Test: La tarea consiste en realizar una prueba para una implementación concreta. La issue será cerrada cuando el test haya sido revisado y aprobado por el integrante asignado a la revisión.
+
+
 ## Origen: Indica de donde proviene la tarea
 
 * Internal: La tarea a realizar pertenece al equipo de este repositorio.
