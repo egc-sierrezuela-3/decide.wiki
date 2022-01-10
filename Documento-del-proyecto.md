@@ -22,13 +22,14 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Sierrezuela-part-2](https://github.com/egc-sierrezuela-2/decide): Nuestro grupo ha añadido filtros en el panel de administración de censo que permiten filtrar los censos por sexo o por edad del votante. Para ello, el grupo sierrezuela-part-2 ha tenido que modificar el modelo User, realizando cambios al módulo authentication. Concretamente, el grupo sierrezuela-2 modificó el modelo User para añadirle los atributos sexo, edad, región y dirección ip.
 
 ## Resumen ejecutivo
-Egc-sierrezuela-3 parte de la herramienta de votaciones Decide como base. En él, se han desarrollado diferentes incrementos funcionales, como parte de la asignatura Evolución y Gestión de la Configuración.
+Nuestro equipo egc-sierrezuela-3 parte de la herramienta de votaciones Decide como base. En él, se han desarrollado diferentes incrementos funcionales como parte del proyecto de la asignatura Evolución y Gestión de la Configuración.
 
-Nuestro equipo se ha dedicado a mejorar los subsistemas de Decide: censo, visualización y votación. Estas mejoras se definieron en el M1, y se tomaron las propuestas de mejora tanto de ideas originales como del documento de posibles tareas que ofrece la wiki de la asignatura. Estos incrementos funcionales se detallan en el apartado Incrementos Funcionales del Documento-del-proyecto, a continuación, incluimos un resumen de los mismos:
+Concretamente, nuestro equipo se ha centrado en mejorar los módulos censo, visualización y votación. Estas mejoras se definieron en el M1, y se tomaron las propuestas de mejora tanto de ideas originales como del documento de posibles tareas que ofrece la wiki de la asignatura. Estos incrementos funcionales se detallan en el apartado _Incrementos Funcionales_ de este mismo documento. A continuación, incluimos un resumen de los mismos:
+
 
 [Exportación de censo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#31-exportaci%C3%B3n-de-censo): La funcionalidad de exportación de censo permite guardar en un archivo csv los censos que el usuario desee. Para acceder a esta funcionalidad es imprescindible que el usuario tenga el rol de administrador.
 
-[Importación de censo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#32-importaci%C3%B3n-de-censo): Esta funcionalidad permite importar un censo completo dado un archivo csv con el formato indicado, existe una vista en la cual se importa un archivo .csv y este es importado al censo.
+[Importación de censo](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#32-importaci%C3%B3n-de-censo): Esta funcionalidad permite importar un censo completo dado un archivo csv con el formato indicado.
 
 [Validación de creación de censos](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#33-validaci%C3%B3n-de-creaci%C3%B3n-de-censos): La validación de creación de censos se encarga de comprobar si los ids que hacen referencia a la votación y a los usuarios existen en la base de datos. Si ese es el caso, el censo se creará correctamente
 
@@ -43,6 +44,11 @@ Nuestro equipo se ha dedicado a mejorar los subsistemas de Decide: censo, visual
 [Mostrar información en tiempo real en visualización de resultados](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#38-mostrar-informaci%C3%B3n-en-tiempo-real-en-visualizaci%C3%B3n-de-resultados): Antes de realizar esta implementación, los únicos datos de una votación que se podían conocer eran los resultados obtenidos una vez que esta finalizara. Conocer cuántas personas están censadas en la votación e, incluso, cuantas han votado ya se vuelve algo fácil de conocer.
 
 [Pintado de gráficas en visualización](https://github.com/egc-sierrezuela-3/decide/wiki/Documento-del-proyecto#39-pintado-de-gr%C3%A1ficas-en-visualizaci%C3%B3n): Esta funcionalidad consiste en representar los datos en tiempo real para aquellas votaciones que se encuentran en progreso de una manera mucho más visual.
+
+Para minimizar el número de fallos se han realizado pruebas. Cuando un incremento funcional terminaba de desarrollarse, inmediatamente se realizaban pruebas para comprobar que la aplicación se comportaba de la manera esperada. En concreto, se han realizado pruebas unitarias, para probar pequeñas partes del código, y pruebas de navegación, para probar recorridos complejos por la aplicación. 
+La aplicación, por otro lado, ha sido desplegada en remoto mediante la Plataforma como Servicio Heroku. Además, esta ha sido desplegada también mediante contenedores gracias a la herramienta Docker. Sin embargo, para desarrollar la aplicación, nuestro equipo ha optado por el uso de entornos virtuales de Python mediante virtualenv.
+
+Finalmente, se ha utilizado un servidor de Integración Continua para la ejecución de las pruebas de manera automática, así como el despliegue continuo de la aplicación en Heroku. Para ello, se ha utilizado la herramienta GitHub Actions, en la que hemos definido un workflow que contiene dos jobs y  que se ejecuta cuando se realiza un push sobre la rama de integración continua.
 
 ### Herramientas usadas para la medición de las métricas
 
