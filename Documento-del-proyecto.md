@@ -5,15 +5,14 @@
 * Asignatura: Evolución y gestión de la configuración
 
 ## Indicadores del proyecto
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
 | Miembro del equipo| Horas 	| Commits| LoC| Test| Issues| Incremento|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| García Cáceres María| 74 | 32 | 436 | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Mostrar datos en tiempo real, pintado de gráficas en visualizer](https://github.com/egc-sierrezuela-3/decide/projects/3) |
-| Gutierrez Ceballos Pablo | - | 1 | 60 |  | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | [URL personalizada en votaciones](https://github.com/egc-sierrezuela-3/decide/projects/2) |
-| Parrado Gordón Raúl | 72 | 20 | 1107 |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | [Importación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
-| Roldán Cadena Jesús | 73 | 15 | 595 | 8 | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | [Exportación de censo, filtrados de sexo y edad en censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
-| Torres Gómez Lucía | 75 | 21 | 925 |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | [Múltiples preguntas en votaciones, tipo de post-procesado en votación](https://github.com/egc-sierrezuela-3/decide/projects/2), [validación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| García Cáceres María| 74 | 32 | [436](https://github.com/egc-sierrezuela-3/decide/graphs/contributors) | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Mostrar datos en tiempo real, pintado de gráficas en visualizer](https://github.com/egc-sierrezuela-3/decide/projects/3) |
+| Gutierrez Ceballos Pablo | - | 1 | [60](https://github.com/egc-sierrezuela-3/decide/graphs/contributors) |  | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | [URL personalizada en votaciones](https://github.com/egc-sierrezuela-3/decide/projects/2) |
+| Parrado Gordón Raúl | 72 | 20 | [1107](https://github.com/egc-sierrezuela-3/decide/graphs/contributors) |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | [Importación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| Roldán Cadena Jesús | 73 | 15 | [595] | 8 | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | [Exportación de censo, filtrados de sexo y edad en censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
+| Torres Gómez Lucía | 75 | 21 | [925](https://github.com/egc-sierrezuela-3/decide/graphs/contributors) |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | [Múltiples preguntas en votaciones, tipo de post-procesado en votación](https://github.com/egc-sierrezuela-3/decide/projects/2), [validación de censo](https://github.com/egc-sierrezuela-3/decide/projects/1) |
 
 
 ## Integración con otros equipos
@@ -187,7 +186,7 @@ Esta funcionalidad consiste en representar los datos en tiempo real para aquella
 En nuestro proyecto, esta funcionalidad es accesible desde el módulo visualizer y eligiendo la votación que se quiere mostrar: visualizer/id-votación.
 ![Imagen grafica](https://user-images.githubusercontent.com/73033204/148678163-5d76af05-ed9f-4062-bc9f-6f48fcc61859.png)
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 Para gestionar el desarrollo de nuestro proyecto hemos utilizado la herramienta [Github](https://github.com/). Github permite poder centralizar un repositorio remoto de fácil acceso para todos nuestros miembros y, en nuestro caso, facilita mucho el desarrollo al ya estar familiarizados con él. Permite la creación de diferentes ramas totalmente independientes entre sí, por lo hemos podido definir que cada funcionalidad o prueba nueva implementada se llevaría a cabo en una rama. 
 
 Para desarrollar el proyecto se han creado issues. Cada issue representa una tarea a realizar, que puede ser redactar documentación, desarrollar o testear una funcionalidad, realizar un despliegue, etc. 
