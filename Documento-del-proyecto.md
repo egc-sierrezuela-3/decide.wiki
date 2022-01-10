@@ -9,11 +9,11 @@
 
 | Miembro del equipo| Horas 	| Commits| LoC| Test| Issues| Incremento|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| García Cáceres María| XX | 32 | 436 | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Módulo visualización](https://github.com/egc-sierrezuela-3/decide/projects/3) |
-| Gutierrez Ceballos Pablo | 1 | 1 | 60 |  | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | 1 |
-| Parrado Gordón Raúl | XX | 20 | 1107 |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | 12 |
+| García Cáceres María| XX | 32 | 436 | [12](https://github.com/egc-sierrezuela-3/decide/tree/test/visualizer-2) | [14](https://github.com/egc-sierrezuela-3/decide/issues?q=is%3Aissue+assignee%3Amargarcac1+is%3Aclosed) | [ Mostrar datos en tiempo real, pintado de gráficas en visualizer](https://github.com/egc-sierrezuela-3/decide/projects/3) |
+| Gutierrez Ceballos Pablo | 1 | 1 | 60 |  | [1](https://github.com/egc-sierrezuela-3/decide/tree/feature/votacion-17) | URL personalizada en votaciones |
+| Parrado Gordón Raúl | XX | 20 | 1107 |  | [10](https://github.com/egc-sierrezuela-3/decide/issues/assigned/raupargor) | Importación de censo |
 | Roldán Cadena Jesús | XX | 15 | 595 | 8 | [15](https://github.com/egc-sierrezuela-3/decide/issues/assigned/jesrolcad) | Exportación de censo, filtrados de sexo y edad en censo |
-| Torres Gómez Lucía | XX | 21 | 925 |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | 10 |
+| Torres Gómez Lucía | XX | 21 | 925 |  | [8](https://github.com/egc-sierrezuela-3/decide/issues/assigned/luctorgom) | Múltiples preguntas en votaciones, tipo de post-procesado en votación, validación de censo |
 
 
 ## Integración con otros equipos
