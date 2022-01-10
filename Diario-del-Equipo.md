@@ -52,12 +52,12 @@
   * Acuerdo 2021-04-01: Se han acordado una serie de tareas para realizar de los módulos votación, censo y visualización. 
 
 ## ACTA 2021-05
-* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
   * Acuerdo 2021-05-01: Se ha acordado una nueva repartición de tareas relacionadas con los módulos de votación, censo y visualización.
 
 ## ACTA 2021-06
-* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
   * Acuerdo 2021-06-01: Se ha revisado el estado del proyecto y con ello las tareas finalizadas. Se han aprobado todos los incrementos realizados 
 sobre el proyecto.
@@ -65,13 +65,13 @@ sobre el proyecto.
   * Acuerdo 2021-06-02: Se ha acordado una nueva fecha para realizar una nueva revisión del proyecto.
 
 ## ACTA 2021-07
-* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
   * Acuerdo 2021-07-01: Se ha revisado el estado del proyecto y con ello las tareas que no se revisaron en la anterior reunión. Se han aprobado todos los incrementos realizados sobre el proyecto.  
   * Acuerdo 2021-07-02: Se ha acordado la fecha para realizar la última revisión del proyecto.
 
 ## ACTA 2021-08
-* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez, Pablo Gutiérrez Ceballos, Raúl Parrado Gordón y María García Cáceres.
+* Asistentes: Jesús Roldán Cadena, Lucía Torres Gómez,  Raúl Parrado Gordón y María García Cáceres.
 * Acuerdos tomados:
   * Acuerdo 2021-08-01: Se ha acordado el abandono voluntario del miembro Pablo Gutiérrez del proyecto. Se ha re-asignado el trabajo que tenía asignado.  
 
