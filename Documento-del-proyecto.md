@@ -213,6 +213,8 @@ A partir de este punto, supongamos que la tarea es obligatoria de realizar, por 
 Una vez que el desarrollador ha terminado su tarea y ha subido su rama correspondiente, creará una `pull request` hacia la rama `develop`, en la que explica el trabajo realizado y moverá su tarea a la columna `“Review”`, comenzando así el proceso de **revisión** de la tarea. Además, en la `pull request` asignará a un revisor que se encargará de comprobar que la tarea ha sido completada con éxito. 
 El revisor es el rol que se encarga de aprobar o denegar los cambios. Para informar de su decisión, el revisor dejará un breve comentario en la `pull request`, tal y como se puede ver en la siguiente imagen. 
 
+![Discusión en una pull request](https://user-images.githubusercontent.com/72762597/148803409-92a08a89-34f6-4f71-a8c0-2f981930ecbd.png)
+
 Si el revisor acepta los cambios, entonces debe aceptar el merge hacia la rama `develop`. Una vez que se ha producido la aceptación del trabajo realizado en la tarea, entonces su responsable debe cambiar su estado a `“Done”` y cerrar la issue. 
 Sin embargo, si el revisor deniega los cambios, se realizarán los cambios pertinentes y se volverá a subir la rama. Este paso se repetirá hasta que el revisor no apruebe los cambios desarrollados. 
 
