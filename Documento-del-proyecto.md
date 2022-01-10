@@ -52,13 +52,11 @@ Finalmente, se ha utilizado un servidor de Integración Continua para la ejecuci
 
 ### Herramientas usadas para la medición de las métricas
 
-**GitHub**. Se ha usado para obtener los commits y las incidencias de los miembros del equipo, además, podemos conocer los incrementos funcionales también accediendo al apartado Projects de GitHub.
+**GitHub**. Se ha usado para obtener los commits y las líneas de código del apartado `Insights`. Además, las métricas sobre incidencias se han obtenido del apartado `Issues`.
 
 ### Integración con otros equipos
 
-La integración con otros equipos viene detallada en el apartado Integración con otros equipos del Documento-del-proyecto. Como resumen, debemos conocer que nos hemos integrado con 2 equipos, por lo que nuestro proyecto es de tipo Part. Estos equipos tienen desplegados sus proyectos individuales en sus respectivos repositorios Sierrezuela-part-1 y Sierrezuela-part-2, y la integración se ha realizado en el proyecto general llamado egc-sierrezuela.
-
-Los cambios realizados en los módulos realizados por estos equipos han afectado a los módulos cabina de votación y visualización, además, se han realizado cambios en el modelo User que también se han tenido que integrar.
+La integración con otros equipos viene detallada en el apartado `Integración con otros equipos` de este mismo documento. Nos hemos integrado con 2 equipos, por lo que nuestro proyecto es de tipo Part. Estos equipos tienen desplegados sus proyectos individuales en sus respectivos repositorios egc-sierrezuela-part-1 y egc-sierrezuela-part-2, y la integración se ha realizado en el proyecto general llamado egc-sierrezuela.
 
 
 ## Descripción del sistema
